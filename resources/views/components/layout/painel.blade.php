@@ -6,6 +6,7 @@
 <head>
 <x-layout.cabeca-html />
 <meta name="robots" content="noindex">
+<meta name="csrf-token" content="{{ csrf_token() }}">
 <title>{{ $titulo }} · Painel</title>
 @vite(['resources/css/painel.css', 'resources/js/painel.js'])
 </head>

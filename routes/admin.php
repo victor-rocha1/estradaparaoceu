@@ -6,7 +6,9 @@ use App\Http\Controllers\Painel\ConteudoController;
 use App\Http\Controllers\Painel\EntradaController;
 use App\Http\Controllers\Painel\FotoController;
 use App\Http\Controllers\Painel\GeralController;
+use App\Http\Controllers\Painel\InicioController;
 use App\Http\Controllers\Painel\LivroController;
+use App\Http\Controllers\Painel\OrdemController;
 use App\Http\Controllers\Painel\TercoController;
 use App\Http\Middleware\SoAdministrador;
 use Illuminate\Support\Facades\Route;
@@ -24,6 +26,9 @@ Route::middleware(SoAdministrador::class)->group(function () {
     Route::post('sair', [EntradaController::class, 'sair'])->name('sair');
     Route::get('/', GeralController::class)->name('geral');
     Route::get('fotos', FotoController::class)->name('fotos');
+    Route::get('inicio', [InicioController::class, 'mostrar'])->name('inicio');
+    Route::put('inicio', [InicioController::class, 'destacar']);
+    Route::put('ordem/{lista}', OrdemController::class)->where('lista', 'inicio|tercos|[0-9]+')->name('ordem');
 
     Route::controller(LivroController::class)->prefix('biblia')->group(function () {
         Route::get('/', 'index')->name('livros');
