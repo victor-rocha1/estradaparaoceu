@@ -16,7 +16,8 @@ Registro para outra sessão continuar dali. Histórias e critérios: cofre, `04 
 | HU03 e HU07, parte 1 | Pronta, telas conferidas (já com Santos e Orações, sem foto) | `feat(site)` |
 | HT05 Endereços e compartilhamento | Pronta; tag `etapa-1` | `feat(HT05)` |
 | HT04, HU03 e HU07, parte 2 | Prontas, telas conferidas; tag `etapa-2` | `feat(HT04)` |
-| HU04, HU08, resto da HU07 | A fazer; depois, tag `etapa-3` | |
+| HU04 Rezar o terço e resto da HU07 | Prontas, telas conferidas | `feat(HU04)` |
+| HU08 Ordem e destaque | A fazer; depois, tag `etapa-3` | |
 | HT06 Preparar a publicação | A fazer, sem publicar | |
 
 ## Decisões tomadas durante a construção
@@ -36,6 +37,7 @@ Registro para outra sessão continuar dali. Histórias e critérios: cofre, `04 
 - **Leitura:** da lista, abre na janela do protótipo; pelo link direto, a mesma folha aparece como página.
 - **Capítulos não publicados:** a página do livro mostra só os publicados; no protótipo apareciam os 14.
 - **Fotos:** até 8 MB e 30 megapixels, viram WebP de até 1200px, sem os dados do aparelho. Trocar ou tirar a foto apaga a antiga, se ninguém mais a usa. O campo "O que aparece na foto" e a opção "Tirar a foto" não estão no `painel.html`: a história pede a descrição, e sem a opção uma foto não teria como sair do ar.
+- **Terços:** o painel tem a mais a duração, a conta que acende no desenho, a dica, as meditações e as orações usadas, que a página do protótipo mostra. "Novo terço" usa o desenho de cinco dezenas.
 - **Imagem de compartilhar:** desenhada na hora com o título da página, em `/compartilhar.jpg`. O endereço é assinado, para ninguém gerar imagem do site com outro texto.
 - **Descrição pendente:** enquanto `textos.descricao` e as aberturas forem `null`, a página sai sem descrição, em vez de uma inventada.
 

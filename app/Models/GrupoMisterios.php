@@ -24,6 +24,12 @@ class GrupoMisterios extends Model
         return collect(self::DIAS)->only(explode(',', $this->dias))->join(', ', ' e ');
     }
 
+    /** Posição do primeiro dia na semana, para pôr os grupos em ordem. */
+    public function primeiroDia(): int
+    {
+        return (int) min(array_map(fn (string $dia) => array_search($dia, array_keys(self::DIAS), true), explode(',', $this->dias)));
+    }
+
     public static function deHoje(): ?self
     {
         return self::all()->first->rezadoHoje();

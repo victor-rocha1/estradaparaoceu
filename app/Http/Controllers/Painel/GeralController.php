@@ -7,6 +7,7 @@ use App\Enums\Estado;
 use App\Http\Controllers\Controller;
 use App\Models\Capitulo;
 use App\Models\Conteudo;
+use App\Models\Terco;
 use Illuminate\View\View;
 
 class GeralController extends Controller
@@ -26,8 +27,16 @@ class GeralController extends Controller
             }
         }
 
+        // Os terços já nascem na lista, vazios: só contam depois de começados.
+        $tercos = Terco::where('estado', '!=', Estado::Publicado)->orderBy('ordem')
+            ->where(fn ($q) => $q->where('estado', Estado::Revisao)->orWhereNotNull('introducao')->orWhereHas('passos'))->get();
+        if ($tercos->isNotEmpty()) {
+            $pendentes->push(['nome' => 'Terços', 'url' => route('painel.tercos'), 'itens' => $tercos]);
+        }
+
         $noAr = Capitulo::publicados()->with('livro')->latest('publicado_em')->take(6)->get()
             ->concat(Conteudo::publicados()->with(['secao', 'santo'])->latest('publicado_em')->take(6)->get())
+            ->concat(Terco::publicados()->latest('publicado_em')->take(6)->get())
             ->sortByDesc('publicado_em')->take(6);
 
         return view('pages.painel.geral', ['pendentes' => $pendentes, 'porGrupo' => self::POR_GRUPO, 'noAr' => $noAr]);

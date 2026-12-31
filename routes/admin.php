@@ -7,6 +7,7 @@ use App\Http\Controllers\Painel\EntradaController;
 use App\Http\Controllers\Painel\FotoController;
 use App\Http\Controllers\Painel\GeralController;
 use App\Http\Controllers\Painel\LivroController;
+use App\Http\Controllers\Painel\TercoController;
 use App\Http\Middleware\SoAdministrador;
 use Illuminate\Support\Facades\Route;
 
@@ -36,6 +37,14 @@ Route::middleware(SoAdministrador::class)->group(function () {
         Route::get('novo', 'novo')->name('.novo');
         Route::get('{capitulo:numero}', 'editar')->whereNumber('capitulo')->name('.editar');
         Route::put('{capitulo:numero}', 'salvar')->whereNumber('capitulo')->name('.salvar');
+    });
+
+    Route::controller(TercoController::class)->prefix('tercos')->name('tercos')->group(function () {
+        Route::get('/', 'index');
+        Route::post('/', 'criar')->name('.criar');
+        Route::get('novo', 'novo')->name('.novo');
+        Route::get('{terco}', 'editar')->whereNumber('terco')->name('.editar');
+        Route::put('{terco}', 'salvar')->whereNumber('terco')->name('.salvar');
     });
 
     // Jesus, Maria, santos, orações, Missa e reflexões: a mesma tela, com os campos de cada uma.

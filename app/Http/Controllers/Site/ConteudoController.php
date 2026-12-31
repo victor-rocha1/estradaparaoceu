@@ -69,7 +69,7 @@ class ConteudoController extends Controller
     {
         $categoria = Categoria::from(request()->segment(1));
         if ($categoria === Categoria::Oracoes && $terco = Terco::firstWhere('slug', $slug)) {
-            return view('pages.em-breve', ['titulo' => $terco->titulo, 'editar' => null]);
+            return $terco->publicado() ? $this->paginaDoTerco($terco) : view('pages.em-breve', ['titulo' => $terco->titulo, 'editar' => $terco->urlNoPainel()]);
         }
 
         $conteudo = Conteudo::publicados()->where('categoria', $categoria)->where('slug', $slug)->with(self::RELACOES)->firstOrFail();
@@ -77,6 +77,18 @@ class ConteudoController extends Controller
         return $categoria === Categoria::Missa && $conteudo->secao->parteDaMissa()
             ? redirect($conteudo->url())
             : $this->paginaDeLeitura($conteudo);
+    }
+
+    /** Também é a prévia do painel. */
+    public function paginaDoTerco(Terco $terco): View
+    {
+        // Os grupos vêm na ordem da semana, só com os mistérios que já têm acontecimento publicado.
+        $grupos = $terco->slug !== 'santo-terco' ? collect() : $this->secoes(Categoria::Jesus)->filter->misterios
+            ->each(fn (Secao $s) => $s->setRelation('conteudos', $s->conteudos->filter(fn (Conteudo $c) => $c->acontecimento?->misterio)->sortBy('acontecimento.misterio')))
+            ->filter(fn (Secao $s) => $s->conteudos->isNotEmpty())
+            ->sortBy(fn (Secao $s) => $s->misterios->primeiroDia());
+
+        return view('pages.terco', ['terco' => $terco, 'grupos' => $grupos, 'oracoes' => $terco->oracoes()->publicados()->with('secao')->get()]);
     }
 
     /** Também é a prévia do painel. */
