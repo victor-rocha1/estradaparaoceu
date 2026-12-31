@@ -6,14 +6,14 @@ Registro para outra sessão continuar dali. Histórias e critérios: cofre, `04 
 
 | História | Situação | Commit |
 |---|---|---|
-| HT01 Visual base | Código e testes prontos; falta comparar as telas com o protótipo | `feat(HT01)` |
+| HT01 Visual base | Pronta, telas conferidas | `feat(HT01)` |
 | HT02 Banco e estrutura | Pronta | `feat(HT02)` |
-| HT03 Proteger painel e publicação | Pronta; a prévia protegida entra com a HU06 | `feat(HT03)` |
-| HU05 Entrar no painel | Código e testes prontos; falta comparar as telas | `feat(site)` |
-| HU06 Publicar capítulos | Código e testes prontos; falta comparar as telas | `feat(site)` |
-| HU01 Estudar a Bíblia | Código e testes prontos; falta comparar as telas | `feat(site)` |
-| HU02 Ver o Início | A fazer | |
-| HU03 e HU07, parte 1 | Código e testes prontos (já com Santos e Orações, sem foto); falta comparar as telas | `feat(site)` |
+| HT03 Proteger painel e publicação | Pronta | `feat(HT03)` |
+| HU05 Entrar no painel | Pronta, telas conferidas | `feat(site)` |
+| HU06 Publicar capítulos | Pronta, telas conferidas | `feat(site)` |
+| HU01 Estudar a Bíblia | Pronta, telas conferidas | `feat(site)` |
+| HU02 Ver o Início | Pronta, telas conferidas | `feat(HU02)` |
+| HU03 e HU07, parte 1 | Pronta, telas conferidas (já com Santos e Orações, sem foto) | `feat(site)` |
 | HT05 Endereços e compartilhamento | A fazer; depois, tag `etapa-1` | |
 | HT04, HU03 e HU07, parte 2 | A fazer; depois, tag `etapa-2` | |
 | HU04, HU08, resto da HU07 | A fazer; depois, tag `etapa-3` | |
@@ -32,8 +32,18 @@ Registro para outra sessão continuar dali. Histórias e critérios: cofre, `04 
 - **Campos a mais que no `painel.html`:** os cartões e a leitura do site precisam deles. Destaque e linha pequena do cartão, linha acima do título, número do mistério, símbolo do apóstolo, cor ou desenho (Missa) e botão no fim da leitura.
 - **Prévia:** grava, desenha a página de verdade e desfaz tudo no banco. Nada fica salvo.
 - **Endereço do conteúdo:** nasce do título e não muda depois, para os links compartilhados continuarem valendo.
-- **Filtros:** só aparecem com dois grupos ou mais publicados.
+- **Filtros:** só aparecem com dois grupos ou mais publicados. Marca de um santo só não vira filtro.
+- **Leitura:** da lista, abre na janela do protótipo; pelo link direto, a mesma folha aparece como página.
 - **Capítulos não publicados:** a página do livro mostra só os publicados; no protótipo apareciam os 14.
+
+## Comparação das telas
+
+Feita em 390, 768 e 1440px, claro e escuro, com um banco só para isso (`tests/Visual/PrototipoSeeder.php`, que recusa qualquer banco que não seja o `estrada_visual`). Sem rolagem lateral. Diferenças que ficaram, todas de conteúdo:
+
+- Bíblia, no site e no painel: 73 livros em vez de 8.
+- Livro: todos os capítulos listados estão publicados, então todos têm "Ler o capítulo".
+- Início: o destaque mostra o começo do texto do próprio estudo.
+- Santos: os créditos das fotos vêm do cadastro de cada foto.
 
 ## Depende do Victor
 

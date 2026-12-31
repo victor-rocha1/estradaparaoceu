@@ -3,9 +3,10 @@
 use App\Enums\Categoria;
 use App\Http\Controllers\Site\BibliaController;
 use App\Http\Controllers\Site\ConteudoController;
+use App\Http\Controllers\Site\InicioController;
 use Illuminate\Support\Facades\Route;
 
-Route::view('/', 'pages.inicio')->name('inicio');
+Route::get('/', InicioController::class)->name('inicio');
 
 Route::controller(BibliaController::class)->prefix('biblia')->group(function () {
     Route::get('/', 'index')->name('biblia');

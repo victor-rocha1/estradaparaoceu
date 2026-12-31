@@ -38,8 +38,10 @@ class ConteudoController extends Controller
     {
         $secoes = $this->secoes(Categoria::Santos);
         $todos = $secoes->flatMap->conteudos;
+        // Marca de um santo só não vira filtro: ele já está à vista, com a marca escrita no cartão.
         $filtros = $todos->flatMap->marcas->unique('id')->sortBy('ordem')
-            ->mapWithKeys(fn ($m) => [$m->slug => [$m->nome, $todos->filter(fn ($s) => $s->marcas->contains($m))->count()]]);
+            ->mapWithKeys(fn ($m) => [$m->slug => [$m->nome, $todos->filter(fn ($s) => $s->marcas->contains($m))->count()]])
+            ->filter(fn (array $filtro) => $filtro[1] > 1);
         if ($apostolos = $secoes->get('apostolos')?->conteudos->count()) {
             $filtros->prepend(['Apóstolos', $apostolos], 'apostolos');
         }

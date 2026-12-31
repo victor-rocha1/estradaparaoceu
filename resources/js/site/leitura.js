@@ -46,7 +46,7 @@ if (capitulo || partes.length) {
 }
 
 /* Endereço de um momento da Missa: /missa#gloria abre aquele momento. */
-const alvo = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+const alvo = document.getElementById(decodeURIComponent(location.hash.slice(1)));
 if (alvo?.matches('details')) {
     alvo.open = true;
     alvo.scrollIntoView();

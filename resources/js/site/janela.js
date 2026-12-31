@@ -43,6 +43,8 @@ function fechar() {
 document.addEventListener('click', (e) => {
     if (e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
     const link = e.target.closest('a[data-janela]');
+    // Na página da própria leitura não há lista por baixo: Anterior e Próximo só mudam de página.
+    if (link && $('main [data-leitura]')) return;
     if (link) {
         e.preventDefault();
         const dentro = janela.contains(link);

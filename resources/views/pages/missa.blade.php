@@ -27,7 +27,7 @@
     <x-site.em-breve />
     @else
     <x-site.filtros rotulo="Filtrar símbolos" :opcoes="['todos' => 'Todos'] + $assuntosNoAr->map->nome->all()" />
-    @foreach ([[$assuntosNoAr->only('cores'), 4], [$assuntosNoAr->except('cores'), 5]] as [$grupos, $colunas])
+    @foreach ([[$assuntosNoAr->where('slug', 'cores'), 4], [$assuntosNoAr->where('slug', '!=', 'cores'), 5]] as [$grupos, $colunas])
     @if ($grupos->isNotEmpty())
     <div class="grade" style="--col:{{ $colunas }};margin-top:20px" data-lista>
       @foreach ($grupos->flatMap->conteudos as $item)

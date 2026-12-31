@@ -82,6 +82,7 @@ class SecoesTest extends TestCase
         $santo->santo()->create(['festa' => '12 de outubro', 'epoca' => '1991–2006']);
         $santo->marcas()->attach([Marca::create(['slug' => 'jovens', 'nome' => 'Jovens', 'ordem' => 1])->id, Marca::create(['slug' => 'eucaristia', 'nome' => 'Eucaristia', 'ordem' => 2])->id]);
         Marca::create(['slug' => 'martires', 'nome' => 'Mártires']);
+        $this->conteudo('santos', 'santos', 'Santa Teresinha')->marcas()->attach($santo->marcas()->pluck('marcas.id'));
 
         $this->get('/santos')->assertSee('12 de outubro')->assertSee('data-marcas="jovens eucaristia"', false)->assertSee('data-filtro="jovens"', false)->assertDontSee('Mártires')->assertSee('data-busca', false)->assertDontSee('<img', false);
         $this->get('/santos/sao-carlo-acutis')->assertSeeInOrder(['12 de outubro', 'São Carlo Acutis', '1991–2006', 'Frase do santo', 'Texto de São Carlo Acutis', 'Exemplo de vida']);
@@ -119,6 +120,27 @@ class SecoesTest extends TestCase
         $this->get('/missa')->assertSeeInOrder(['Ritos Iniciais', 'Procissão', 'De pé', 'O que acontece', 'O que significa', 'Significado de Procissão', 'Palavra do Senhor.', 'Graças a Deus.', 'Primeira leitura', 'Verde']);
         $this->get('/missa/verde')->assertOk();
         $this->get('/missa/primeira-leitura')->assertRedirect(url('/missa').'#primeira-leitura');
+    }
+
+    public function test_marca_de_um_santo_so_nao_vira_filtro(): void
+    {
+        $this->estrutura();
+        [$martires, $fundadores] = [Marca::create(['nome' => 'Mártires', 'slug' => 'martires', 'ordem' => 1]), Marca::create(['nome' => 'Fundadores', 'slug' => 'fundadores', 'ordem' => 2])];
+        $jovens = Marca::create(['nome' => 'Jovens', 'slug' => 'jovens', 'ordem' => 3]);
+        $this->conteudo('santos', 'santos', 'Santa Inês')->marcas()->attach([$martires->id, $jovens->id]);
+        $this->conteudo('santos', 'santos', 'São Tarcísio')->marcas()->attach([$martires->id, $jovens->id]);
+        $this->conteudo('santos', 'santos', 'São Francisco')->marcas()->attach($fundadores);
+
+        $this->get('/santos')->assertSee('data-filtro="martires"', false)->assertDontSee('data-filtro="fundadores"', false)->assertSee('Fundadores');
+    }
+
+    public function test_cores_liturgicas_ficam_em_uma_linha_so_delas(): void
+    {
+        $this->estrutura();
+        $this->conteudo('missa', 'cores', 'Verde', mais: ['icone' => 'verde']);
+        $this->conteudo('missa', 'simbolos', 'O Círio Pascal', mais: ['icone' => 'vela']);
+
+        $this->get('/missa')->assertSeeInOrder(['--col:4', 'Verde', '--col:5', 'O Círio Pascal'], false);
     }
 
     public function test_reflexoes_mostram_titulo_categoria_e_chamada_sem_data(): void

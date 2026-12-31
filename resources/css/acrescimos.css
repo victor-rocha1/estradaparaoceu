@@ -14,3 +14,14 @@ h1 .pendente{font-size:.6em}
 .caps li:last-child{grid-column:span var(--sobra4)}
 @media (max-width:1180px){.caps li:last-child{grid-column:span var(--sobra2)}}
 @media (max-width:620px){.caps li:last-child{grid-column:auto}}
+/* a leitura aberta pelo endereço dela: a mesma folha da janela, como página */
+.leitura-pagina .janela{width:100%;max-width:820px;max-height:none;margin-inline:auto;overflow:visible;box-shadow:none;border-inline:1px solid var(--linha-cartao);border-bottom:1px solid var(--linha-cartao)}
+.leitura-pagina .janela.retrato{max-width:1080px}
+.leitura-pagina .rola{overflow:visible}
+.leitura-pagina .janela figure{top:calc(var(--cabeca) + 24px)}
+.leitura-pagina .so-na-janela{display:none}
+.janela h1{font-size:clamp(1.75rem,1.4rem + 1.3vw,2.5rem);color:var(--titulo);margin:4px 0 6px}
+.janela .vida h2{font-size:1.125rem;color:var(--subtitulo);margin:0 0 4px}
+@media (max-width:620px){.leitura-pagina .janela{border-radius:var(--raio)}}
+/* etapa com só uma ou duas paradas publicadas: a conta das colunas do protótipo começa em três */
+@media (min-width:941px){.estrada.curta{grid-template-columns:repeat(var(--n),minmax(0,1fr))}.estrada.curta .dito{width:min(100%,340px)}}
