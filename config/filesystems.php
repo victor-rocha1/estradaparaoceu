@@ -47,6 +47,21 @@ return [
             'report' => false,
         ],
 
+        // Cópia diária: qualquer serviço compatível com S3 (Backblaze B2, Cloudflare R2, AWS). O balde precisa ser privado.
+        'copias_s3' => [
+            'driver' => 's3',
+            'key' => env('COPIA_S3_CHAVE'),
+            'secret' => env('COPIA_S3_SEGREDO'),
+            'region' => env('COPIA_S3_REGIAO') ?: 'auto',
+            'bucket' => env('COPIA_S3_BALDE'),
+            'endpoint' => env('COPIA_S3_ENDERECO'),
+            'use_path_style_endpoint' => true,
+            // Fora da AWS, nem todo serviço aceita a conferência extra que a biblioteca manda por padrão.
+            'request_checksum_calculation' => 'when_required',
+            'response_checksum_validation' => 'when_required',
+            'throw' => true,
+        ],
+
         's3' => [
             'driver' => 's3',
             'key' => env('AWS_ACCESS_KEY_ID'),

@@ -8,6 +8,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Capitulo;
 use App\Models\Conteudo;
 use App\Models\Terco;
+use App\Support\CopiaDeSeguranca;
 use Illuminate\View\View;
 
 class GeralController extends Controller
@@ -39,6 +40,6 @@ class GeralController extends Controller
             ->concat(Terco::publicados()->latest('publicado_em')->take(6)->get())
             ->sortByDesc('publicado_em')->take(6);
 
-        return view('pages.painel.geral', ['pendentes' => $pendentes, 'porGrupo' => self::POR_GRUPO, 'noAr' => $noAr]);
+        return view('pages.painel.geral', ['pendentes' => $pendentes, 'porGrupo' => self::POR_GRUPO, 'noAr' => $noAr, 'avisoDaCopia' => app()->isProduction() ? CopiaDeSeguranca::aviso() : null]);
     }
 }

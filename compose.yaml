@@ -1,4 +1,4 @@
-# MariaDB local, na mesma versão da Hostinger (12.3). Só aceita conexão deste computador.
+# MariaDB local, na mesma versão do servidor. Só aceita conexão deste computador.
 name: estrada-para-o-ceu
 
 services:

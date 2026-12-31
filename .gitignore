@@ -19,6 +19,12 @@ public_html/hot
 /docs/
 /docker/
 /CLAUDE.md
+/AGENTS.md
+/ARCHITECTURE.md
+/prototipo/CLAUDE.md
+/prototipo/README.md
+/dev/hospedagem/
+/dev/pacote.php
 
 storage/*.key
 .env
@@ -37,5 +43,6 @@ auth.json
 
 /public/fotos
 /storage/app/copias
+/publicar
 .claude/settings.local.json
 .claude-mem*

@@ -7,7 +7,8 @@
         "php": "^8.3",
         "laravel/framework": "^13.17",
         "laravel/socialite": "^5.33",
-        "laravel/tinker": "^3.0"
+        "laravel/tinker": "^3.0",
+        "league/flysystem-aws-s3-v3": "^3.35"
     },
     "require-dev": {
         "laravel/pint": "^1.27",
@@ -50,12 +51,14 @@
         "estilo": [
             "@php vendor/bin/pint"
         ],
+        "pre-autoload-dump": "Aws\\Script\\Composer\\Composer::removeUnusedServices",
         "post-autoload-dump": [
             "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
             "@php artisan package:discover --ansi"
         ]
     },
     "extra": {
+        "aws/aws-sdk-php": ["S3"],
         "laravel": {
             "dont-discover": []
         }
@@ -76,7 +79,7 @@
     "prefer-stable": true,
     "scripts-descriptions": {
         "preparar": "Instala as dependências, cria o .env e monta o CSS e o JavaScript.",
-        "dev": "Sobe o banco e o site em http://localhost:8000.",
+        "dev": "Sobe o banco e o site no computador.",
         "test": "Roda todos os testes no banco estrada_teste.",
         "estilo": "Formata o código PHP."
     }
