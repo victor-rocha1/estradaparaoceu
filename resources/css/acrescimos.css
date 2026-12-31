@@ -1,0 +1,7 @@
+/* ===== O que o protótipo não desenhou ou que mudou ao virar sistema ===== */
+
+/* texto que o Victor ainda vai escrever; não aparece em produção */
+.pendente{background:none;color:inherit;font:inherit;border:1px dashed currentColor;border-radius:3px;padding:.05em .35em;opacity:.75}
+h1 .pendente{font-size:.6em}
+/* a fita do rodapé virou link, para funcionar sem JavaScript */
+.pe-marca p span:empty{display:none}
