@@ -13,7 +13,7 @@
     @foreach ($partes as $parte)
     <section class="parte" id="parte-{{ $parte->slug }}"><header><h2>{{ $parte->nome }}</h2>@if ($parte->conteudos->isNotEmpty())<p>{{ $parte->texto }}</p><p class="meta">{{ $parte->referencia }}</p>@endif</header>
       @forelse ($parte->conteudos as $item)
-      <details class="momento" id="{{ $item->slug }}" @if (++$numero === 1) open @endif><summary><b>{{ $numero }}</b><span class="nome"><h3>{{ $item->titulo }}</h3><span class="previa">{{ $item->texto }}</span></span><span class="postura">{{ $item->momento?->posicao }}</span><span class="mais" aria-hidden="true"></span></summary><div class="corpo"><div><h4>O que acontece</h4><x-ui.paragrafos :texto="$item->texto" /></div>@if ($item->aplicacao)<div><h4>O que significa</h4><x-ui.paragrafos :texto="$item->aplicacao" /></div>@endif
+      <details class="momento" id="{{ $item->slug }}" @if (++$numero === 1) open @endif><summary><b>{{ $numero }}</b><span class="nome"><h3>{{ $item->titulo }}</h3><span class="previa">{{ $item->texto }}</span></span><span class="mais" aria-hidden="true"></span></summary><div class="corpo"><div><h4>O que acontece</h4><x-ui.paragrafos :texto="$item->texto" /></div>@if ($item->aplicacao)<div><h4>O que significa</h4><x-ui.paragrafos :texto="$item->aplicacao" /></div>@endif
         @if ($item->momento?->sacerdote || $item->momento?->povo)<div class="dialogo">@if ($item->momento->sacerdote)<p><small>Quem preside ou lê</small>{!! nl2br(e($item->momento->sacerdote), false) !!}</p>@endif @if ($item->momento->povo)<p><small>Nós respondemos</small><b>{!! nl2br(e($item->momento->povo), false) !!}</b></p>@endif</div>@endif
       </div></details>
       @empty

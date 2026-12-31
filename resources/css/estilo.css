@@ -308,14 +308,13 @@ a.terco-carta:hover{background:color-mix(in srgb,#162a47 88%,#fff);border-color:
 .parte>header{display:grid;gap:6px;margin-bottom:16px}
 .momento{border-top:1px solid var(--linha)}
 .momento:last-child{border-bottom:1px solid var(--linha)}
-.momento summary{display:grid;grid-template-columns:44px minmax(0,1fr) 96px 24px;gap:16px;align-items:center;min-height:68px;padding:13px 6px;cursor:pointer;list-style:none;transition:background .18s}
+.momento summary{display:grid;grid-template-columns:44px minmax(0,1fr) 24px;gap:16px;align-items:center;min-height:68px;padding:13px 6px;cursor:pointer;list-style:none;transition:background .18s}
 .momento summary::-webkit-details-marker{display:none}
 .momento summary:hover{background:var(--superficie)}
 .momento summary>b{font:500 1.625rem/1 var(--serif);color:var(--dourado-texto);text-align:center;font-variant-numeric:lining-nums}
 .momento .nome{display:grid;grid-template-columns:minmax(0,.42fr) minmax(0,1fr);gap:4px 32px;align-items:center}
 .momento .previa{font-size:1rem;line-height:1.5;color:var(--secundario)}
 .momento[open] .previa{visibility:hidden}
-.momento .postura{text-align:right;font-size:.9375rem;color:var(--secundario)}
 .mais{width:16px;height:16px;position:relative;justify-self:center}
 .mais::before,.mais::after{content:'';position:absolute;inset:7px 0;background:var(--subtitulo);transition:transform .28s var(--curva)}
 .mais::after{transform:rotate(90deg)}
@@ -469,7 +468,7 @@ a.terco-carta:hover{background:color-mix(in srgb,#162a47 88%,#fff);border-color:
   .etapa-fim .botao{width:100%}
   .apostolo{min-height:0}
   .momento summary{grid-template-columns:32px minmax(0,1fr) 20px;gap:12px}
-  .momento .postura{text-align:left;grid-column:2;grid-row:2;margin-top:-10px}.momento summary>b{font-size:1.375rem}
+  .momento summary>b{font-size:1.375rem}
   .momento .corpo{grid-template-columns:minmax(0,1fr);padding:4px 0 26px}
   .janela,.janela.retrato{width:100vw;max-width:100vw;max-height:94dvh;margin:auto 0 0;border-radius:12px 12px 0 0}
   .retrato .rola{grid-template-columns:minmax(0,1fr)}

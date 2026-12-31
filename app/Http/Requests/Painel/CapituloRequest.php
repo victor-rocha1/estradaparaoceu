@@ -40,7 +40,7 @@ class CapituloRequest extends FichaRequest
             'numero.between' => 'Use um número inteiro.',
             'numero.unique' => 'O capítulo :input já existe. Abra-o para editar.',
             'passagens.required' => 'Escreva ao menos uma passagem para publicar.',
-            'passagens.*.catecismo.regex' => 'Inclua o número do parágrafo do Catecismo.',
+            'passagens.*.catecismo.regex' => 'Falta o número do parágrafo do Catecismo, como em CIC 302. Se o texto não cita o Catecismo, passe para Explicação e deixe este campo em branco.',
         ];
     }
 }

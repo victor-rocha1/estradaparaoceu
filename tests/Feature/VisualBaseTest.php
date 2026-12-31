@@ -45,6 +45,8 @@ class VisualBaseTest extends TestCase
         $html = $this->get('/')->getContent();
 
         $this->assertLessThan(strpos($html, '</head>'), strpos($html, "localStorage.getItem('tema')"));
+        // O padrão é o claro: a preferência do aparelho não liga o escuro sozinha.
+        $this->assertStringNotContainsString('prefers-color-scheme', $html);
         $this->assertLessThan(strpos($html, 'rel="stylesheet"') ?: PHP_INT_MAX, strpos($html, "localStorage.getItem('tema')"));
     }
 

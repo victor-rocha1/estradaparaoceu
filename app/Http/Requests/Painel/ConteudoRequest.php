@@ -96,7 +96,6 @@ class ConteudoRequest extends FichaRequest
             ],
             Categoria::Oracoes => ['referencia' => $curto(190, $publicar)],
             Categoria::Missa => [
-                'posicao' => $curto(40),
                 'sacerdote' => ['nullable', 'string', self::LONGO],
                 'povo' => ['nullable', 'string', self::LONGO],
                 'chamada' => $curto(255),

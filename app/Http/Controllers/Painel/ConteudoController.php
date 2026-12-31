@@ -74,7 +74,7 @@ class ConteudoController extends FichaController
         }
         if ($conteudo->categoria === Categoria::Missa) {
             $secao->parteDaMissa()
-                ? $conteudo->momento()->updateOrCreate([], $request->safe(['posicao', 'sacerdote', 'povo']))
+                ? $conteudo->momento()->updateOrCreate([], $request->safe(['sacerdote', 'povo']))
                 : $conteudo->momento()->delete();
         }
     }

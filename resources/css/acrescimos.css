@@ -25,3 +25,14 @@ h1 .pendente{font-size:.6em}
 @media (max-width:620px){.leitura-pagina .janela{border-radius:var(--raio)}}
 /* etapa com só uma ou duas paradas publicadas: a conta das colunas do protótipo começa em três */
 @media (min-width:941px){.estrada.curta{grid-template-columns:repeat(var(--n),minmax(0,1fr))}.estrada.curta .dito{width:min(100%,340px)}}
+/* Jesus e Maria: o desenho se forma ao abrir a página, com o mesmo movimento do símbolo do Início */
+.arte .raio{transform-origin:200px 200px;animation:raio .9s var(--curva) both;animation-delay:calc(.55s + var(--i)*28ms)}
+.arte .traco{animation:traca 1s .1s var(--curva) backwards}
+.arte .traco+.traco{animation-delay:.45s}
+.arte .letras{animation:aparece .7s 1.1s both}
+.arte .monograma text{animation:sobe-letra .9s .1s var(--curva) both}
+.arte .monograma text+text{animation-delay:.3s}
+.arte .estrela{transform-box:fill-box;transform-origin:center;animation:acende .6s var(--curva) both;animation-delay:calc(.6s + var(--i)*70ms)}
+@keyframes traca{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
+@keyframes sobe-letra{from{opacity:0;transform:translateY(24px)}}
+@keyframes acende{from{opacity:0;transform:scale(.2)}}

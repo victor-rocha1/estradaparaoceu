@@ -117,7 +117,9 @@ class SecoesTest extends TestCase
         }
         $this->conteudo('missa', 'cores', 'Verde', mais: ['icone' => 'verde']);
 
-        $this->get('/missa')->assertSeeInOrder(['Ritos Iniciais', 'Procissão', 'De pé', 'O que acontece', 'O que significa', 'Significado de Procissão', 'Palavra do Senhor.', 'Graças a Deus.', 'Primeira leitura', 'Verde']);
+        $this->get('/missa')->assertSeeInOrder(['Ritos Iniciais', 'Procissão', 'O que acontece', 'O que significa', 'Significado de Procissão', 'Palavra do Senhor.', 'Graças a Deus.', 'Primeira leitura', 'Verde'])
+            // Pedido do Victor: a posição do corpo não aparece.
+            ->assertDontSee('De pé');
         $this->get('/missa/verde')->assertOk();
         $this->get('/missa/primeira-leitura')->assertRedirect(url('/missa').'#primeira-leitura');
     }

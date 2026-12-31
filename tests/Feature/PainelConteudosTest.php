@@ -87,7 +87,7 @@ class PainelConteudosTest extends TestCase
     {
         $so = [
             'jesus' => ['Fruto do mistério'], 'maria' => ['Seção da página'], 'santos' => ['Dia da festa'], 'oracoes' => ['Quando rezar'],
-            'missa' => ['Posição do corpo', 'O sacerdote diz', 'Respondemos'], 'reflexoes' => [],
+            'missa' => ['O sacerdote diz', 'Respondemos'], 'reflexoes' => [],
         ];
         $this->secao('jesus', 'infancia')->misterios()->create(['nome' => 'Mistérios gozosos', 'dias' => 'seg']);
         $this->secao('maria', 'outra');
@@ -116,12 +116,13 @@ class PainelConteudosTest extends TestCase
         $this->assertSame(Categoria::Jesus, $item->categoria);
     }
 
-    public function test_momento_da_missa_guarda_posicao_e_falas(): void
+    public function test_momento_da_missa_guarda_as_falas_e_nao_pede_a_posicao(): void
     {
-        $this->post('/admin/missa', $this->dados('missa', 'palavra', ['posicao' => 'Sentados', 'sacerdote' => 'Palavra do Senhor.', 'povo' => 'Graças a Deus.']))->assertSessionHasNoErrors();
+        $this->post('/admin/missa', $this->dados('missa', 'palavra', ['sacerdote' => 'Palavra do Senhor.', 'povo' => 'Graças a Deus.']))->assertSessionHasNoErrors();
 
+        $this->get('/admin/missa/novo')->assertDontSee('Posição do corpo');
         $momento = Conteudo::sole()->momento;
-        $this->assertSame(['Sentados', 'Palavra do Senhor.', 'Graças a Deus.'], [$momento->posicao, $momento->sacerdote, $momento->povo]);
+        $this->assertSame(['Palavra do Senhor.', 'Graças a Deus.'], [$momento->sacerdote, $momento->povo]);
     }
 
     public function test_recusa_secao_de_outra_categoria(): void
