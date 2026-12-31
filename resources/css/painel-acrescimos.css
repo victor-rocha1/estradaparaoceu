@@ -1,0 +1,2 @@
+/* aviso de recusa na tela de entrada */
+.aviso-entrada{width:100%;border:2px solid var(--titulo);border-radius:var(--raio);padding:12px 16px;color:var(--titulo);font-weight:600}

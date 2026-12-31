@@ -15,6 +15,12 @@ class User extends Authenticatable
         return ['ativo' => 'boolean', 'ultimo_acesso_em' => 'datetime'];
     }
 
+    /** Não existe senha: o Laravel pergunta por ela ao entrar. */
+    public function getAuthPassword(): string
+    {
+        return '';
+    }
+
     /** Só o administrador ativo usa o painel. O papel "revisor" existe no banco, mas ainda não tem acesso. */
     public function podeUsarPainel(): bool
     {

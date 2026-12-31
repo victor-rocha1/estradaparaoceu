@@ -16,22 +16,22 @@ class BancoTest extends TestCase
 
     private const PUBLICADO = ['estado' => 'publicado', 'publicado_em' => '2027-01-01 10:00:00'];
 
-    private function livro(array $dados = []): int
+    private function livroCru(array $dados = []): int
     {
         return DB::table('livros')->insertGetId($dados + ['slug' => 'tobias', 'nome' => 'Tobias', 'testamento' => 'AT', 'ordem' => 17]);
     }
 
-    private function capitulo(int $livro, array $dados = []): int
+    private function capituloCru(int $livro, array $dados = []): int
     {
         return DB::table('capitulos')->insertGetId($dados + ['livro_id' => $livro, 'numero' => 14, 'titulo' => 'Título']);
     }
 
-    private function secao(string $categoria = 'jesus'): int
+    private function secaoCrua(string $categoria = 'jesus'): int
     {
         return DB::table('secoes')->insertGetId(['categoria' => $categoria, 'slug' => 'grupo', 'nome' => 'Grupo', 'ordem' => 1]);
     }
 
-    private function conteudo(int $secao, array $dados = []): int
+    private function conteudoCru(int $secao, array $dados = []): int
     {
         return DB::table('conteudos')->insertGetId($dados + ['secao_id' => $secao, 'categoria' => 'jesus', 'slug' => 'item', 'titulo' => 'Item']);
     }
@@ -70,9 +70,9 @@ class BancoTest extends TestCase
     private function gravar(string $tabela, array $dados): void
     {
         match ($tabela) {
-            'livros' => $this->livro($dados),
-            'capitulos' => $this->capitulo($this->livro(), $dados),
-            'conteudos' => $this->conteudo($this->secao(), $dados),
+            'livros' => $this->livroCru($dados),
+            'capitulos' => $this->capituloCru($this->livroCru(), $dados),
+            'conteudos' => $this->conteudoCru($this->secaoCrua(), $dados),
             'tercos' => DB::table('tercos')->insert($dados + ['slug' => 'terco', 'titulo' => 'Terço']),
         };
     }
@@ -105,18 +105,18 @@ class BancoTest extends TestCase
 
     public function test_recusa_testamento_categoria_e_papel_fora_da_lista(): void
     {
-        $this->recusa(fn () => $this->livro(['testamento' => 'XX']));
-        $this->recusa(fn () => $this->secao('outra'));
+        $this->recusa(fn () => $this->livroCru(['testamento' => 'XX']));
+        $this->recusa(fn () => $this->secaoCrua('outra'));
         $this->recusa(fn () => DB::table('users')->insert(['name' => 'A', 'email' => 'a@a.test', 'papel' => 'dono']));
     }
 
     public function test_recusa_capitulo_repetido_ou_com_numero_zero(): void
     {
-        $livro = $this->livro();
-        $this->capitulo($livro);
+        $livro = $this->livroCru();
+        $this->capituloCru($livro);
 
-        $this->recusa(fn () => $this->capitulo($livro));
-        $this->recusa(fn () => $this->capitulo($livro, ['numero' => 0]));
+        $this->recusa(fn () => $this->capituloCru($livro));
+        $this->recusa(fn () => $this->capituloCru($livro, ['numero' => 0]));
     }
 
     public function test_recusa_foto_sem_credito(): void
@@ -126,25 +126,25 @@ class BancoTest extends TestCase
 
     public function test_recusa_conteudo_em_secao_de_outra_categoria(): void
     {
-        $secao = $this->secao('maria');
+        $secao = $this->secaoCrua('maria');
 
-        $this->recusa(fn () => $this->conteudo($secao));
+        $this->recusa(fn () => $this->conteudoCru($secao));
     }
 
     public function test_recusa_dois_conteudos_com_o_mesmo_endereco_na_categoria(): void
     {
-        $secao = $this->secao();
-        $this->conteudo($secao);
+        $secao = $this->secaoCrua();
+        $this->conteudoCru($secao);
 
-        $this->recusa(fn () => $this->conteudo($secao));
+        $this->recusa(fn () => $this->conteudoCru($secao));
     }
 
     public function test_recusa_apagar_livro_com_capitulos_e_foto_em_uso(): void
     {
-        $livro = $this->livro();
-        $this->capitulo($livro);
+        $livro = $this->livroCru();
+        $this->capituloCru($livro);
         $foto = $this->foto();
-        $this->conteudo($this->secao(), ['foto_id' => $foto]);
+        $this->conteudoCru($this->secaoCrua(), ['foto_id' => $foto]);
 
         $this->recusa(fn () => DB::table('livros')->delete($livro));
         $this->recusa(fn () => DB::table('fotos')->delete($foto));
@@ -160,7 +160,7 @@ class BancoTest extends TestCase
 
     public function test_apagar_capitulo_leva_as_passagens_junto(): void
     {
-        $capitulo = $this->capitulo($this->livro());
+        $capitulo = $this->capituloCru($this->livroCru());
         DB::table('passagens')->insert(['capitulo_id' => $capitulo, 'ordem' => 1, 'titulo' => 'P']);
 
         DB::table('capitulos')->delete($capitulo);

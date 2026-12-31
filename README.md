@@ -7,13 +7,12 @@ Site católico de estudo da Bíblia, com painel para o dono publicar. Laravel 13
 Precisa de PHP 8.3, Composer, Node e Docker.
 
 ```bash
-docker compose up -d --wait   # sobe o MariaDB na porta 3316
-composer preparar             # cria o .env, instala, cria as tabelas e a estrutura inicial
-composer dev                  # http://localhost:8000
+composer preparar             # instala tudo e cria o .env com uma chave nova
+composer dev                  # sobe o banco, cria as tabelas e abre http://localhost:8000
 composer test                 # testes
 ```
 
-Preencha no `.env`, antes do `composer preparar` ou rodando `php artisan db:seed` depois: `ADMIN_EMAIL` (quem entra no painel), `GOOGLE_CLIENT_ID` e `GOOGLE_CLIENT_SECRET`.
+Depois do `composer preparar`, preencha no `.env`: `ADMIN_EMAIL` (quem entra no painel), `GOOGLE_CLIENT_ID` e `GOOGLE_CLIENT_SECRET`.
 
 ## Onde está cada coisa
 

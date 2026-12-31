@@ -12,7 +12,11 @@ class Texto
         if ($texto === null) {
             return null;
         }
-        $texto = strip_tags(str_replace(["\r\n", "\r"], "\n", $texto));
+        $texto = str_replace(["\r\n", "\r"], "\n", $texto);
+        // Só o que parece tag sai: strip_tags apagaria o resto da linha depois de um "<" solto.
+        do {
+            $texto = preg_replace('~<!--.*?-->|</?[a-z][^>]*>~is', '', $texto, -1, $tirou);
+        } while ($tirou);
         $texto = preg_replace(["/[ \t]+$/m", "/\n{3,}/"], ['', "\n\n"], $texto);
 
         return trim($texto) === '' ? null : trim($texto);

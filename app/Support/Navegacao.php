@@ -2,7 +2,7 @@
 
 namespace App\Support;
 
-/** O menu do site: seis itens, dois deles com gaveta. */
+/** O menu do site, com seis itens, dois deles com gaveta, e o menu do painel. */
 class Navegacao
 {
     /** @return list<array{nome: string, caminho?: string, filhos?: list<array{caminho: string, nome: string, icone: string, texto: string}>}> */
@@ -43,5 +43,27 @@ class Navegacao
             ->filter(fn (string $caminho) => $pagina === $caminho || str_starts_with($pagina, $caminho.'/'))
             ->sortByDesc(fn (string $caminho) => strlen($caminho))
             ->first() ?? '';
+    }
+
+    /** @return array<string, list<array{string, string, string}>> título do grupo => [caminho, nome, ícone] */
+    public static function painel(): array
+    {
+        return [
+            '' => [['', 'Visão geral', 'painel']],
+            'Conteúdo' => [
+                ['biblia', 'Bíblia', 'livro'],
+                ['jesus', 'Jesus', 'jhs'],
+                ['maria', 'Maria', 'maria'],
+                ['santos', 'Santos', 'santo'],
+                ['oracoes', 'Orações', 'vela'],
+                ['tercos', 'Terços', 'terco'],
+                ['missa', 'Missa', 'calice'],
+                ['reflexoes', 'Reflexões', 'pena'],
+            ],
+            'Site' => [
+                ['inicio', 'Início', 'casa'],
+                ['fotos', 'Fotos', 'foto'],
+            ],
+        ];
     }
 }
