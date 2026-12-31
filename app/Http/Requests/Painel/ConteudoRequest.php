@@ -4,11 +4,17 @@ namespace App\Http\Requests\Painel;
 
 use App\Enums\Categoria;
 use App\Models\Secao;
+use App\Support\FotoEnviada;
+use Closure;
+use Illuminate\Contracts\Validation\Validator;
+use Illuminate\Http\UploadedFile;
 use Illuminate\Validation\Rule;
 
 class ConteudoRequest extends FichaRequest
 {
     private ?Secao $secao = null;
+
+    private ?string $foto = null;
 
     public function categoria(): Categoria
     {
@@ -27,9 +33,35 @@ class ConteudoRequest extends FichaRequest
         parent::prepareForValidation();
     }
 
+    /** A foto enviada, já conferida e convertida. */
+    public function foto(): ?string
+    {
+        return $this->foto;
+    }
+
+    private function conferirFoto(string $campo, UploadedFile $arquivo, Closure $recusar): void
+    {
+        if (! FotoEnviada::cabe($arquivo->getPathname())) {
+            $recusar('A foto é grande demais. Use uma com até 30 megapixels.');
+        } elseif (! $this->foto = FotoEnviada::converter($arquivo->getPathname())) {
+            $recusar('Não foi possível abrir esta foto. Escolha outra.');
+        }
+    }
+
+    protected function failedValidation(Validator $validator): void
+    {
+        // O navegador não guarda o arquivo escolhido quando a página volta com erro.
+        if ($this->files->has('foto') && ! $validator->errors()->has('foto')) {
+            $validator->errors()->add('foto', 'Escolha a foto de novo.');
+        }
+
+        parent::failedValidation($validator);
+    }
+
     protected function campos(): array
     {
         $publicar = $this->aoPublicar();
+        $comFoto = $this->files->has('foto') || ($this->route('conteudo')?->foto_id && ! $this->boolean('tirar_foto')) ? 'required' : 'nullable';
         $curto = fn (int $max, string $regra = 'nullable') => [$regra, 'string', "max:$max"];
 
         return [
@@ -55,6 +87,10 @@ class ConteudoRequest extends FichaRequest
                 'festa' => $curto(60, $publicar),
                 'epoca' => $curto(80),
                 'icone' => $curto(20),
+                'foto' => ['bail', 'nullable', 'file', 'max:'.FotoEnviada::PESO_MAXIMO_KB, 'mimes:jpg,png,webp', $this->conferirFoto(...)],
+                'foto_credito' => $curto(255, $comFoto),
+                'foto_descricao' => $curto(190, $comFoto),
+                'tirar_foto' => ['nullable', 'boolean'],
                 'marcas' => ['nullable', 'array'],
                 'marcas.*' => ['integer', 'exists:marcas,id'],
             ],
@@ -80,6 +116,11 @@ class ConteudoRequest extends FichaRequest
             'link_destino.regex' => 'Use um endereço deste site, começando com /. Exemplo: /missa',
             'link_destino.required_with' => 'Informe o endereço do botão.',
             'link_texto.required_with' => 'Informe o texto do botão.',
+            'foto.max' => 'A foto passa de 8 MB. Escolha uma menor.',
+            'foto.mimes' => 'Envie uma foto JPG, PNG ou WebP.',
+            'foto.uploaded' => 'A foto não chegou inteira ou passa de 8 MB. Tente de novo.',
+            'foto_credito.required' => 'Informe o crédito e a licença da foto.',
+            'foto_descricao.required' => 'Descreva a foto.',
             'secao_id.exists' => 'Escolha uma seção da lista.',
         ];
     }

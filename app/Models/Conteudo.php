@@ -97,7 +97,11 @@ class Conteudo extends Model
 
     public function detalheNoPainel(): string
     {
-        return (string) ($this->categoria === Categoria::Reflexoes ? $this->rotulo : ($this->referencia ?? $this->secao->nome));
+        return match ($this->categoria) {
+            Categoria::Reflexoes => (string) $this->rotulo,
+            Categoria::Santos => collect([$this->santo?->festa, $this->santo?->epoca])->filter()->join('. ') ?: $this->secao->nome,
+            default => $this->referencia ?? $this->secao->nome,
+        };
     }
 
     public function urlNoPainel(): string

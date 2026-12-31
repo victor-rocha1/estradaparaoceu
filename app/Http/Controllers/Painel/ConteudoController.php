@@ -6,8 +6,10 @@ use App\Enums\Categoria;
 use App\Http\Controllers\Site\ConteudoController as Site;
 use App\Http\Requests\Painel\ConteudoRequest;
 use App\Models\Conteudo;
+use App\Models\Foto;
 use App\Models\Marca;
 use App\Models\Secao;
+use Illuminate\Support\Facades\DB;
 use Illuminate\View\View;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -15,7 +17,7 @@ class ConteudoController extends FichaController
 {
     public function index(Categoria $categoria): View
     {
-        $secoes = Secao::where('categoria', $categoria)->orderBy('ordem')->with(['conteudos', 'conteudos.santo'])->get();
+        $secoes = Secao::where('categoria', $categoria)->orderBy('ordem')->with(['conteudos', 'conteudos.santo', 'conteudos.foto'])->get();
         $secoes->each(fn (Secao $s) => $s->conteudos->each->setRelation('secao', $s));
 
         return view('pages.painel.conteudos.lista', ['categoria' => $categoria, 'secoes' => $secoes]);
@@ -63,6 +65,7 @@ class ConteudoController extends FichaController
         if ($conteudo->categoria === Categoria::Santos) {
             $conteudo->santo()->updateOrCreate([], ['festa' => (string) ($dados['festa'] ?? ''), 'epoca' => $dados['epoca'] ?? null]);
             $conteudo->marcas()->sync($dados['marcas'] ?? []);
+            $this->gravarFoto($request, $conteudo);
         }
         if ($conteudo->categoria === Categoria::Jesus) {
             $secao->etapa()
@@ -74,6 +77,24 @@ class ConteudoController extends FichaController
                 ? $conteudo->momento()->updateOrCreate([], $request->safe(['posicao', 'sacerdote', 'povo']))
                 : $conteudo->momento()->delete();
         }
+    }
+
+    private function gravarFoto(ConteudoRequest $request, Conteudo $conteudo): void
+    {
+        $antiga = $conteudo->foto;
+        [$credito, $descricao] = [(string) $request->validated('foto_credito'), (string) $request->validated('foto_descricao')];
+
+        if ($webp = $request->foto()) {
+            $conteudo->foto()->associate(Foto::guardar($webp, $credito, $descricao, previa: $request->acao() === 'ver'))->save();
+        } elseif ($request->boolean('tirar_foto')) {
+            $conteudo->foto()->dissociate()->save();
+        } else {
+            $antiga?->update(['credito' => $credito, 'descricao' => $descricao]);
+
+            return;
+        }
+        // Só depois de tudo gravado: se algo falhar, a foto antiga continua no lugar.
+        DB::afterCommit(fn () => $antiga?->apagar());
     }
 
     private function ficha(Categoria $categoria, Conteudo $item): View

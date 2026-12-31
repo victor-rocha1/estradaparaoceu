@@ -19,7 +19,7 @@ class GeralController extends Controller
             ->groupBy(fn (Capitulo $c) => $c->livro->nome)
             ->map(fn ($itens, $nome) => ['nome' => $nome, 'url' => route('painel.capitulos', $itens[0]->livro->slug), 'itens' => $itens])->values();
 
-        $conteudos = Conteudo::with('secao')->where('estado', '!=', Estado::Publicado)->orderBy('ordem')->orderBy('id')->get()->groupBy(fn (Conteudo $c) => $c->categoria->value);
+        $conteudos = Conteudo::with(['secao', 'santo'])->where('estado', '!=', Estado::Publicado)->orderBy('ordem')->orderBy('id')->get()->groupBy(fn (Conteudo $c) => $c->categoria->value);
         foreach (Categoria::cases() as $categoria) {
             if ($itens = $conteudos->get($categoria->value)) {
                 $pendentes->push(['nome' => $categoria->nome(), 'url' => route('painel.conteudos', $categoria), 'itens' => $itens]);
@@ -27,7 +27,7 @@ class GeralController extends Controller
         }
 
         $noAr = Capitulo::publicados()->with('livro')->latest('publicado_em')->take(6)->get()
-            ->concat(Conteudo::publicados()->with('secao')->latest('publicado_em')->take(6)->get())
+            ->concat(Conteudo::publicados()->with(['secao', 'santo'])->latest('publicado_em')->take(6)->get())
             ->sortByDesc('publicado_em')->take(6);
 
         return view('pages.painel.geral', ['pendentes' => $pendentes, 'porGrupo' => self::POR_GRUPO, 'noAr' => $noAr]);

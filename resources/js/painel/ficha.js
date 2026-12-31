@@ -64,6 +64,30 @@ if (ficha) {
         ajustar();
     }
 
+    /* Foto: aparece na hora, e a nova pede o crédito e a descrição dela */
+    const arquivo = $('#c-foto', ficha);
+    arquivo?.addEventListener('change', () => {
+        const foto = arquivo.files[0];
+        if (!foto) return;
+        let recusa = '';
+        if (!arquivo.accept.split(',').includes(foto.type)) recusa = 'Escolha uma foto JPG, PNG ou WebP.';
+        else if (foto.size > arquivo.dataset.limite) recusa = 'A foto passa de 8 MB. Escolha uma menor.';
+        if (recusa) {
+            arquivo.value = '';
+            recado(recusa);
+            return;
+        }
+        const imagem = Object.assign(new Image(), { src: URL.createObjectURL(foto), alt: 'Foto escolhida' });
+        $('[data-foto] > :first-child', ficha).replaceWith(imagem);
+        $$('#c-foto_credito,#c-foto_descricao', ficha).forEach((campo) => {
+            campo.value = '';
+        });
+        const tirar = $('[name=tirar_foto]', ficha);
+        if (tirar) tirar.checked = false;
+        $('#c-foto_credito', ficha).focus();
+        recado('Agora informe o crédito da foto.');
+    });
+
     /* Partes: incluir, remover e mudar a ordem. O servidor grava na ordem em que elas estão na tela. */
     $$('[data-partes]', ficha).forEach((lista) => {
         const um = lista.dataset.partes;

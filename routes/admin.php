@@ -4,6 +4,7 @@ use App\Enums\Categoria;
 use App\Http\Controllers\Painel\CapituloController;
 use App\Http\Controllers\Painel\ConteudoController;
 use App\Http\Controllers\Painel\EntradaController;
+use App\Http\Controllers\Painel\FotoController;
 use App\Http\Controllers\Painel\GeralController;
 use App\Http\Controllers\Painel\LivroController;
 use App\Http\Middleware\SoAdministrador;
@@ -21,6 +22,7 @@ Route::controller(EntradaController::class)->prefix('entrar')->group(function ()
 Route::middleware(SoAdministrador::class)->group(function () {
     Route::post('sair', [EntradaController::class, 'sair'])->name('sair');
     Route::get('/', GeralController::class)->name('geral');
+    Route::get('fotos', FotoController::class)->name('fotos');
 
     Route::controller(LivroController::class)->prefix('biblia')->group(function () {
         Route::get('/', 'index')->name('livros');
