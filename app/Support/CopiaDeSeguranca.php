@@ -159,11 +159,14 @@ class CopiaDeSeguranca
         $sql = fopen($destino, 'w');
         $gravar = fn (string $linha) => self::exigir(fwrite($sql, $linha) === strlen($linha), 'Faltou espaço em disco para a cópia.');
 
+        // Datas em UTC, para valerem em qualquer servidor.
+        $fuso = DB::scalar('SELECT @@session.time_zone');
+        DB::statement("SET time_zone = '+00:00'");
         // Uma foto só do banco, mesmo que alguém publique durante a cópia.
         DB::unprepared('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ');
         DB::unprepared('START TRANSACTION WITH CONSISTENT SNAPSHOT');
         try {
-            $gravar("SET NAMES utf8mb4;\nSET FOREIGN_KEY_CHECKS=0;\nSET SQL_MODE='NO_AUTO_VALUE_ON_ZERO';\n");
+            $gravar("SET NAMES utf8mb4;\nSET time_zone='+00:00';\nSET FOREIGN_KEY_CHECKS=0;\nSET SQL_MODE='NO_AUTO_VALUE_ON_ZERO';\n");
             foreach (DB::select("SHOW FULL TABLES WHERE Table_type = 'BASE TABLE'") as $linha) {
                 $tabela = array_values((array) $linha)[0];
                 $gravar("\nDROP TABLE IF EXISTS `$tabela`;\n".DB::selectOne("SHOW CREATE TABLE `$tabela`")->{'Create Table'}.";\n");
@@ -180,6 +183,7 @@ class CopiaDeSeguranca
             $gravar("\nSET FOREIGN_KEY_CHECKS=1;\n-- fim da copia\n");
         } finally {
             DB::unprepared('COMMIT');
+            DB::statement('SET time_zone = ?', [$fuso]);
             fclose($sql);
         }
     }

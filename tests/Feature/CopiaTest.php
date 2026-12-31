@@ -66,6 +66,8 @@ class CopiaTest extends TestCase
         $this->conteudo('santos', 'santos', 'Criado depois');
         // Tabela de uma versão mais nova: se ficasse, a atualização seguinte não conseguiria criá-la.
         DB::statement('CREATE TABLE criada_depois (id int)');
+        // Restaurar em um servidor com outro fuso não pode mudar as datas.
+        DB::statement("SET time_zone = '+09:00'");
 
         $this->artisan('copia:restaurar', ['arquivo' => Storage::disk('copias')->path($arquivo), '--sim' => true])->assertSuccessful();
 
