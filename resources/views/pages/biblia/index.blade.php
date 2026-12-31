@@ -1,5 +1,5 @@
 @php($total = $grupos->flatten()->count())
-<x-layout.site titulo="Bíblia" :editar="route('painel.livros')">
+<x-layout.site titulo="Bíblia" :descricao="config('textos.biblia.abertura')" :editar="route('painel.livros')">
 <div class="area pagina">
   <div class="abertura"><h1 tabindex="-1">Bíblia</h1><p class="intro"><x-ui.texto-do-site chave="biblia.abertura" pendente="abertura da página Bíblia" /></p></div>
   <div class="barra"><x-site.filtros rotulo="Filtrar livros" :opcoes="['todos' => ['Todos', $total], 'at' => ['Antigo Testamento', $grupos->get('AT', collect())->count()], 'nt' => ['Novo Testamento', $grupos->get('NT', collect())->count()]]" /><x-site.busca rotulo="Buscar livro" /></div>

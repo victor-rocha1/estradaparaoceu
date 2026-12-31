@@ -191,4 +191,11 @@ class PainelCapitulosTest extends TestCase
         $this->get('/biblia/tobias/14')->assertDontSee($botao, false)->assertDontSee('/admin');
         $this->get($capitulo->urlNoPainel())->assertRedirect(route('painel.entrar'));
     }
+
+    public function test_erro_de_validacao_aparece_em_portugues_ao_lado_do_campo(): void
+    {
+        $this->followingRedirects()->from('/admin/biblia/tobias/novo')
+            ->post('/admin/biblia/tobias', $this->dados(['titulo' => str_repeat('a', 400), 'numero' => 'x', 'passagens' => [['resumo' => str_repeat('b', 20001)]]]))
+            ->assertSee('Use no máximo')->assertSee('Use um número inteiro.')->assertDontSee('validation.');
+    }
 }

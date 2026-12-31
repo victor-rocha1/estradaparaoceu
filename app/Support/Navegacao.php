@@ -2,6 +2,8 @@
 
 namespace App\Support;
 
+use App\Enums\Categoria;
+
 /** O menu do site, com seis itens, dois deles com gaveta, e o menu do painel. */
 class Navegacao
 {
@@ -28,6 +30,14 @@ class Navegacao
             ['nome' => 'Missa', 'caminho' => 'missa'],
             ['nome' => 'Reflexões', 'caminho' => 'reflexoes'],
         ];
+    }
+
+    /** O nome da seção aberta: "Bíblia" em qualquer capítulo, "Santos" em qualquer santo. Vazio no Início. */
+    public static function nome(): ?string
+    {
+        $secao = request()->segment(1);
+
+        return $secao === 'biblia' ? 'Bíblia' : Categoria::tryFrom((string) $secao)?->nome();
     }
 
     /** O item do menu que corresponde à página aberta: o caminho mais longo que combina com ela. */

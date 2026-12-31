@@ -14,7 +14,7 @@ Registro para outra sessão continuar dali. Histórias e critérios: cofre, `04 
 | HU01 Estudar a Bíblia | Pronta, telas conferidas | `feat(site)` |
 | HU02 Ver o Início | Pronta, telas conferidas | `feat(HU02)` |
 | HU03 e HU07, parte 1 | Pronta, telas conferidas (já com Santos e Orações, sem foto) | `feat(site)` |
-| HT05 Endereços e compartilhamento | A fazer; depois, tag `etapa-1` | |
+| HT05 Endereços e compartilhamento | Pronta; tag `etapa-1` | `feat(HT05)` |
 | HT04, HU03 e HU07, parte 2 | A fazer; depois, tag `etapa-2` | |
 | HU04, HU08, resto da HU07 | A fazer; depois, tag `etapa-3` | |
 | HT06 Preparar a publicação | A fazer, sem publicar | |
@@ -35,6 +35,8 @@ Registro para outra sessão continuar dali. Histórias e critérios: cofre, `04 
 - **Filtros:** só aparecem com dois grupos ou mais publicados. Marca de um santo só não vira filtro.
 - **Leitura:** da lista, abre na janela do protótipo; pelo link direto, a mesma folha aparece como página.
 - **Capítulos não publicados:** a página do livro mostra só os publicados; no protótipo apareciam os 14.
+- **Imagem de compartilhar:** desenhada na hora com o título da página, em `/compartilhar.jpg`. O endereço é assinado, para ninguém gerar imagem do site com outro texto.
+- **Descrição pendente:** enquanto `textos.descricao` e as aberturas forem `null`, a página sai sem descrição, em vez de uma inventada.
 
 ## Comparação das telas
 

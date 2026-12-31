@@ -10,7 +10,6 @@ use App\Models\Secao;
 use App\Models\Terco;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Http\RedirectResponse;
-use Illuminate\Http\Response;
 use Illuminate\View\View;
 
 /** Jesus, Maria, santos, orações, Missa e reflexões. */
@@ -66,11 +65,11 @@ class ConteudoController extends Controller
         return view('pages.reflexoes', ['reflexoes' => $this->secoes(Categoria::Reflexoes)->flatMap->conteudos]);
     }
 
-    public function ler(string $slug): View|RedirectResponse|Response
+    public function ler(string $slug): View|RedirectResponse
     {
         $categoria = Categoria::from(request()->segment(1));
         if ($categoria === Categoria::Oracoes && $terco = Terco::firstWhere('slug', $slug)) {
-            return response()->view('pages.em-breve', ['titulo' => $terco->titulo, 'editar' => null])->header('X-Robots-Tag', 'noindex');
+            return view('pages.em-breve', ['titulo' => $terco->titulo, 'editar' => null]);
         }
 
         $conteudo = Conteudo::publicados()->where('categoria', $categoria)->where('slug', $slug)->with(self::RELACOES)->firstOrFail();
