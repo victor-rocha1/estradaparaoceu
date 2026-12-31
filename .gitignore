@@ -29,3 +29,8 @@ Homestead.json
 .env.production
 .phpactor.json
 auth.json
+
+/public/fotos
+/storage/app/copias
+.claude/settings.local.json
+.claude-mem*

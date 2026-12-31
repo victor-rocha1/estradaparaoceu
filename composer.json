@@ -1,0 +1,83 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "victor-rocha1/estrada-para-o-ceu",
+    "type": "project",
+    "description": "Estrada para o Céu: portal católico de estudos, com painel de publicação.",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.17",
+        "laravel/socialite": "^5.33",
+        "laravel/tinker": "^3.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.27",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^12.5.12"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "preparar": [
+            "@composer install",
+            "@php -r \"file_exists('.env') || (copy('.env.example', '.env') && passthru('php artisan key:generate'));\"",
+            "npm ci",
+            "npm run build"
+        ],
+        "dev": [
+            "Composer\\Config::disableProcessTimeout",
+            "@putenv PHP_INI_SCAN_DIR=dev/php;../dev/php",
+            "docker compose up -d --wait",
+            "@php artisan migrate --seed --force",
+            "@php artisan storage:link --force",
+            "@php artisan serve --port=8000"
+        ],
+        "test": [
+            "Composer\\Config::disableProcessTimeout",
+            "@putenv PHP_INI_SCAN_DIR=dev/php;../dev/php",
+            "@php vendor/bin/phpunit"
+        ],
+        "estilo": [
+            "@php vendor/bin/pint"
+        ],
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        },
+        "platform": {
+            "php": "8.3.19"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "scripts-descriptions": {
+        "preparar": "Instala as dependências, cria o .env e monta o CSS e o JavaScript.",
+        "dev": "Sobe o banco e o site em http://localhost:8000.",
+        "test": "Roda todos os testes no banco estrada_teste.",
+        "estilo": "Formata o código PHP."
+    }
+}
