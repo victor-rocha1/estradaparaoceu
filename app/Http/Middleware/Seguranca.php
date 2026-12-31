@@ -20,6 +20,7 @@ class Seguranca
         $nonce = Vite::useCspNonce();
         $resposta = $next($request);
 
+        header_remove('X-Powered-By'); // a versão do PHP não interessa a ninguém de fora
         $resposta->headers->add([
             'Content-Security-Policy' => implode('; ', [
                 "default-src 'self'",
