@@ -1,0 +1,331 @@
+[
+ {
+  "categoria": "missa",
+  "secao": "ritos-iniciais",
+  "slug": "procissao-de-entrada",
+  "titulo": "Procissão de entrada",
+  "posicao": "De pé",
+  "texto": "O sacerdote e os ministros caminham até o altar enquanto o povo canta. Ao chegar, o sacerdote beija o altar.",
+  "aplicacao": "A procissão lembra que somos um povo a caminho. O beijo é dado ao altar porque ele é sinal de Cristo."
+ },
+ {
+  "categoria": "missa",
+  "secao": "ritos-iniciais",
+  "slug": "sinal-da-cruz-e-saudacao",
+  "titulo": "Sinal da Cruz e saudação",
+  "posicao": "De pé",
+  "texto": "O sacerdote abre a celebração em nome da Trindade e saúda a assembleia.",
+  "aplicacao": "É Deus quem nos reúne. A saudação anuncia que o Senhor está presente no meio do seu povo.",
+  "sacerdote": "A graça de nosso Senhor Jesus Cristo, o amor do Pai e a comunhão do Espírito Santo estejam convosco.",
+  "povo": "Bendito seja Deus que nos reuniu no amor de Cristo."
+ },
+ {
+  "categoria": "missa",
+  "secao": "ritos-iniciais",
+  "slug": "ato-penitencial",
+  "titulo": "Ato penitencial",
+  "posicao": "De pé",
+  "texto": "Em silêncio, reconhecemos os nossos pecados e pedimos a misericórdia de Deus.",
+  "aplicacao": "Não começamos pelos méritos, mas pela verdade. Este rito não substitui a Confissão quando há pecado grave.",
+  "sacerdote": "Senhor, tende piedade de nós.",
+  "povo": "Senhor, tende piedade de nós."
+ },
+ {
+  "categoria": "missa",
+  "secao": "ritos-iniciais",
+  "slug": "gloria",
+  "titulo": "Glória",
+  "posicao": "De pé",
+  "texto": "Canta-se o antigo hino de louvor ao Pai, ao Filho e ao Espírito Santo, nos domingos, solenidades e festas.",
+  "aplicacao": "Começa com o canto dos anjos na noite de Belém. É omitido no Advento e na Quaresma, para voltar com mais força no Natal e na Páscoa."
+ },
+ {
+  "categoria": "missa",
+  "secao": "ritos-iniciais",
+  "slug": "oracao-do-dia",
+  "titulo": "Oração do dia",
+  "posicao": "De pé",
+  "texto": "O sacerdote diz “Oremos”, faz uma pausa e reza em nome de todos.",
+  "aplicacao": "Também se chama Coleta, porque recolhe os pedidos que cada um trouxe em silêncio. Aproveite a pausa para apresentar o seu.",
+  "sacerdote": "Por nosso Senhor Jesus Cristo, vosso Filho…",
+  "povo": "Amém."
+ },
+ {
+  "categoria": "missa",
+  "secao": "palavra",
+  "slug": "primeira-leitura",
+  "titulo": "Primeira leitura",
+  "posicao": "Sentados",
+  "texto": "Em geral, um trecho do Antigo Testamento. No Tempo Pascal, dos Atos dos Apóstolos.",
+  "aplicacao": "Aos domingos, ela costuma ter ligação com o Evangelho do dia. Tente descobrir qual é.",
+  "sacerdote": "Palavra do Senhor.",
+  "povo": "Graças a Deus."
+ },
+ {
+  "categoria": "missa",
+  "secao": "palavra",
+  "slug": "salmo-responsorial",
+  "titulo": "Salmo responsorial",
+  "posicao": "Sentados",
+  "texto": "O salmista canta os versos, e a assembleia responde com o refrão.",
+  "aplicacao": "Deus falou, e agora respondemos com palavras que Ele mesmo nos deu."
+ },
+ {
+  "categoria": "missa",
+  "secao": "palavra",
+  "slug": "segunda-leitura",
+  "titulo": "Segunda leitura",
+  "posicao": "Sentados",
+  "texto": "Nos domingos e solenidades, um trecho das cartas dos apóstolos ou do Apocalipse.",
+  "aplicacao": "Ouvimos os mesmos conselhos que as primeiras comunidades cristãs receberam.",
+  "sacerdote": "Palavra do Senhor.",
+  "povo": "Graças a Deus."
+ },
+ {
+  "categoria": "missa",
+  "secao": "palavra",
+  "slug": "aclamacao-e-evangelho",
+  "titulo": "Aclamação e Evangelho",
+  "posicao": "De pé",
+  "texto": "Todos se levantam e cantam o Aleluia. O diácono ou o sacerdote proclama o Evangelho.",
+  "aplicacao": "É o ponto alto desta parte: Cristo fala. Fazemos três pequenas cruzes, na testa, nos lábios e no peito, para pensar, anunciar e guardar a sua palavra.",
+  "sacerdote": "Palavra da Salvação.",
+  "povo": "Glória a vós, Senhor."
+ },
+ {
+  "categoria": "missa",
+  "secao": "palavra",
+  "slug": "homilia",
+  "titulo": "Homilia",
+  "posicao": "Sentados",
+  "texto": "O sacerdote ou o diácono explica as leituras e as aproxima da nossa vida.",
+  "aplicacao": "Leve uma frase para casa. Uma só, guardada durante a semana, já dá fruto."
+ },
+ {
+  "categoria": "missa",
+  "secao": "palavra",
+  "slug": "profissao-de-fe",
+  "titulo": "Profissão de fé",
+  "posicao": "De pé",
+  "texto": "Nos domingos e solenidades, rezamos juntos o Credo.",
+  "aplicacao": "Respondemos à Palavra dizendo “creio”. Nas palavras sobre a encarnação do Senhor, todos se inclinam."
+ },
+ {
+  "categoria": "missa",
+  "secao": "palavra",
+  "slug": "oracao-universal",
+  "titulo": "Oração universal",
+  "posicao": "De pé",
+  "texto": "São as preces pela Igreja, pelos governantes, por quem sofre e pela comunidade.",
+  "aplicacao": "Como povo sacerdotal, apresentamos a Deus as necessidades do mundo inteiro.",
+  "sacerdote": "Rezemos ao Senhor.",
+  "povo": "Senhor, escutai a nossa prece."
+ },
+ {
+  "categoria": "missa",
+  "secao": "eucaristia",
+  "slug": "preparacao-das-oferendas",
+  "titulo": "Preparação das oferendas",
+  "posicao": "Sentados",
+  "texto": "Pão e vinho são levados ao altar. O sacerdote mistura um pouco de água ao vinho e lava as mãos.",
+  "aplicacao": "No pão e no vinho vai também o nosso trabalho. Coloque ali, em silêncio, a sua semana.",
+  "sacerdote": "Orai, irmãos e irmãs…",
+  "povo": "Receba o Senhor por tuas mãos este sacrifício, para glória do seu nome, para nosso bem e de toda a sua santa Igreja."
+ },
+ {
+  "categoria": "missa",
+  "secao": "eucaristia",
+  "slug": "prefacio-e-santo",
+  "titulo": "Prefácio e Santo",
+  "posicao": "De pé",
+  "texto": "O sacerdote dá graças ao Pai, e todos cantam o Santo.",
+  "aplicacao": "Unimos a voz à dos anjos. O texto junta a visão de Isaías e a aclamação da entrada em Jerusalém.",
+  "sacerdote": "Corações ao alto.",
+  "povo": "O nosso coração está em Deus."
+ },
+ {
+  "categoria": "missa",
+  "secao": "eucaristia",
+  "slug": "consagracao",
+  "titulo": "Consagração",
+  "posicao": "De joelhos",
+  "texto": "O sacerdote invoca o Espírito Santo e repete as palavras de Jesus na Última Ceia. O pão e o vinho se tornam o Corpo e o Sangue de Cristo.",
+  "aplicacao": "A Igreja chama essa mudança de transubstanciação (CIC, 1376). Quando a hóstia é elevada, olhe para Ele e adore.",
+  "sacerdote": "Mistério da fé!",
+  "povo": "Anunciamos, Senhor, a vossa morte e proclamamos a vossa ressurreição. Vinde, Senhor Jesus!"
+ },
+ {
+  "categoria": "missa",
+  "secao": "eucaristia",
+  "slug": "intercessoes-e-doxologia",
+  "titulo": "Intercessões e doxologia",
+  "posicao": "De pé",
+  "texto": "Rezamos pelo papa, pelo bispo, pelos vivos e pelos falecidos. O sacerdote eleva o Corpo e o Sangue do Senhor.",
+  "aplicacao": "Nosso “amém” confirma toda a Oração Eucarística. Diga com convicção.",
+  "sacerdote": "Por Cristo, com Cristo, em Cristo…",
+  "povo": "Amém."
+ },
+ {
+  "categoria": "missa",
+  "secao": "eucaristia",
+  "slug": "pai-nosso",
+  "titulo": "Pai-Nosso",
+  "posicao": "De pé",
+  "texto": "A assembleia reza a oração que o Senhor ensinou.",
+  "aplicacao": "Pedimos o pão de cada dia e o perdão antes de nos aproximar da mesa."
+ },
+ {
+  "categoria": "missa",
+  "secao": "eucaristia",
+  "slug": "rito-da-paz",
+  "titulo": "Rito da paz",
+  "posicao": "De pé",
+  "texto": "Pedimos a paz para a Igreja e o mundo, e a expressamos a quem está perto.",
+  "aplicacao": "A paz vem de Cristo, presente no altar. O gesto é simples e sóbrio.",
+  "sacerdote": "A paz do Senhor esteja sempre convosco.",
+  "povo": "O amor de Cristo nos uniu."
+ },
+ {
+  "categoria": "missa",
+  "secao": "eucaristia",
+  "slug": "fracao-do-pao",
+  "titulo": "Fração do pão",
+  "posicao": "De pé",
+  "texto": "O sacerdote parte a hóstia enquanto se canta o Cordeiro de Deus.",
+  "aplicacao": "Partir o pão era o nome da Missa entre os primeiros cristãos. Somos muitos, e nos tornamos um só corpo.",
+  "sacerdote": "Eis o Cordeiro de Deus…",
+  "povo": "Senhor, eu não sou digno de que entreis em minha morada, mas dizei uma palavra e serei salvo."
+ },
+ {
+  "categoria": "missa",
+  "secao": "eucaristia",
+  "slug": "comunhao",
+  "titulo": "Comunhão",
+  "posicao": "Em procissão",
+  "texto": "Recebemos o Corpo de Cristo na boca ou na mão. Depois, um tempo de silêncio e a oração final desta parte.",
+  "aplicacao": "Comungamos em estado de graça e com uma hora de jejum. Quem não pode comungar também pode se unir a Jesus pela comunhão espiritual.",
+  "sacerdote": "O Corpo de Cristo.",
+  "povo": "Amém."
+ },
+ {
+  "categoria": "missa",
+  "secao": "ritos-finais",
+  "slug": "bencao-final",
+  "titulo": "Bênção final",
+  "posicao": "De pé",
+  "texto": "O sacerdote abençoa a assembleia em nome da Trindade.",
+  "aplicacao": "Terminamos como começamos, com o sinal da cruz. Saímos marcados por ela.",
+  "sacerdote": "Abençoe-vos Deus todo-poderoso, Pai e Filho e Espírito Santo.",
+  "povo": "Amém."
+ },
+ {
+  "categoria": "missa",
+  "secao": "ritos-finais",
+  "slug": "envio",
+  "titulo": "Envio",
+  "posicao": "De pé",
+  "texto": "O diácono ou o sacerdote despede o povo e beija o altar.",
+  "aplicacao": "A palavra Missa vem de “missio”, envio (cf. CIC, 1332). Quem recebeu Jesus o leva para casa, para o trabalho e para a rua.",
+  "sacerdote": "Ide em paz, e o Senhor vos acompanhe.",
+  "povo": "Graças a Deus."
+ },
+ {
+  "categoria": "missa",
+  "secao": "cores",
+  "slug": "verde",
+  "titulo": "Verde",
+  "rotulo": "Cores litúrgicas",
+  "referencia": "Tempo Comum",
+  "texto": "Usado durante o Tempo Comum, o verde simboliza a esperança, a vida que brota e o amadurecimento constante da nossa caminhada com Cristo.\n\nNão é um tempo “menor” ou monótono: é justamente no ordinário da vida que aprofundamos os ensinamentos do Evangelho.",
+  "chamada": "O Tempo Comum e a esperança que amadurece no ordinário da vida.",
+  "icone": "verde"
+ },
+ {
+  "categoria": "missa",
+  "secao": "cores",
+  "slug": "roxo",
+  "titulo": "Roxo",
+  "rotulo": "Cores litúrgicas",
+  "referencia": "Advento e Quaresma",
+  "texto": "O roxo convida a Igreja à sobriedade, à revisão de vida e ao arrependimento sincero. Aparece no Advento, espera do Natal, e na Quaresma, preparação para a Páscoa.\n\nMais do que tristeza, é a cor da purificação que nos torna prontos para a alegria verdadeira.",
+  "chamada": "Advento e Quaresma: recolhimento, penitência e conversão.",
+  "icone": "roxo"
+ },
+ {
+  "categoria": "missa",
+  "secao": "cores",
+  "slug": "vermelho",
+  "titulo": "Vermelho",
+  "rotulo": "Cores litúrgicas",
+  "referencia": "Pentecostes, Domingo de Ramos, Sexta-feira Santa e mártires",
+  "texto": "O vermelho evoca o fogo do Espírito Santo que transforma os apóstolos e o sangue derramado por Cristo e pelos mártires em testemunho do amor supremo.\n\nLembra-nos que amar a Cristo até o fim exige coragem e entrega generosa.",
+  "chamada": "O fogo do Espírito em Pentecostes e o sangue dos mártires.",
+  "icone": "vermelho"
+ },
+ {
+  "categoria": "missa",
+  "secao": "cores",
+  "slug": "branco",
+  "titulo": "Branco",
+  "rotulo": "Cores litúrgicas",
+  "referencia": "Natal, Páscoa, festas do Senhor, de Maria e dos santos não mártires",
+  "texto": "O branco é a cor da luz e da alegria. Lembra as vestes de Cristo na Transfiguração e a veste branca que recebemos no Batismo.\n\nNas grandes solenidades pode ser substituído pelo dourado, que ressalta a festa.",
+  "chamada": "Natal, Páscoa e as festas do Senhor: alegria e luz.",
+  "icone": "branco"
+ },
+ {
+  "categoria": "missa",
+  "secao": "simbolos",
+  "slug": "jhs",
+  "titulo": "O monograma JHS",
+  "rotulo": "Símbolos",
+  "referencia": "Também escrito IHS",
+  "texto": "Originado das primeiras letras do nome de Jesus em grego (ΙΗΣΟΥΣ), o monograma foi amplamente difundido por São Bernardino de Sena e tornou-se também emblema da Eucaristia.\n\nNa identidade do @estradaparao.ceu, ele brilha no centro da cruz e da hóstia como sinal de que Cristo é o centro de tudo.",
+  "chamada": "Uma das mais antigas abreviaturas do Santíssimo Nome de Jesus.",
+  "icone": "jhs"
+ },
+ {
+  "categoria": "missa",
+  "secao": "simbolos",
+  "slug": "cirio",
+  "titulo": "O Círio Pascal",
+  "rotulo": "Símbolos",
+  "referencia": "Aceso na Vigília Pascal",
+  "texto": "Na noite da Páscoa, o círio é aceso no fogo novo e entra na igreja às escuras enquanto se proclama: “Eis a luz de Cristo”. Nele estão gravados a cruz, o ano, o Alfa e o Ômega.\n\nPermanece junto ao ambão durante o Tempo Pascal e volta a ser aceso nos batizados e nas exéquias.",
+  "chamada": "A luz de Cristo ressuscitado que entra na igreja escura na Vigília.",
+  "icone": "vela"
+ },
+ {
+  "categoria": "missa",
+  "secao": "ritos",
+  "slug": "incenso",
+  "titulo": "Por que usamos incenso?",
+  "rotulo": "Ritos",
+  "referencia": "“Suba a minha oração como incenso.” (cf. Sl 141,2)",
+  "texto": "A fumaça que sobe é figura da oração dos fiéis que se eleva a Deus, como descreve também o Apocalipse (Ap 8,3-4).\n\nNa Missa podem ser incensados o altar, o Evangeliário, as oferendas, o sacerdote e o povo. É um gesto de reverência ao que pertence a Deus.",
+  "chamada": "A fumaça que sobe é figura da oração que se eleva a Deus.",
+  "icone": "incenso"
+ },
+ {
+  "categoria": "missa",
+  "secao": "tradicoes",
+  "slug": "ostensorio",
+  "titulo": "O ostensório e a adoração",
+  "rotulo": "Tradições",
+  "referencia": "Do latim “ostendere”, mostrar",
+  "texto": "O ostensório em forma de sol com raios dourados proclama que Jesus é o Sol da Justiça que ilumina as trevas do mundo.\n\nA Adoração Eucarística é um dos momentos mais fecundos de silêncio na Igreja: simplesmente estar diante daquele que nos ama.",
+  "chamada": "Do latim “ostendere”, mostrar: Cristo exposto à nossa contemplação.",
+  "icone": "ostensorio"
+ },
+ {
+  "categoria": "missa",
+  "secao": "tradicoes",
+  "slug": "agua",
+  "titulo": "Por que nos benzemos com água benta?",
+  "rotulo": "Tradições",
+  "referencia": "Ao entrar na igreja",
+  "texto": "Tocar a água benta e fazer o Sinal da Cruz une dois grandes mistérios: a graça batismal que nos tornou filhos de Deus e a redenção conquistada na Cruz.\n\nÉ um lembrete físico de que entramos em um espaço sagrado e deixamos as distrações do lado de fora.",
+  "chamada": "O gesto na entrada da igreja recorda o nosso Batismo.",
+  "icone": "gota"
+ }
+]

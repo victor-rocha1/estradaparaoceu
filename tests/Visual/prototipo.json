@@ -1,0 +1,713 @@
+{
+ "santos": [
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "carlo",
+   "titulo": "São Carlo Acutis",
+   "citacao": "“A Eucaristia é a minha estrada para o céu.”",
+   "texto": "Carlo Acutis nasceu em Londres e cresceu em Milão. Desde criança demonstrou um amor extraordinário por Jesus presente no Santíssimo Sacramento, participando da Santa Missa diariamente e rezando o Terço todos os dias.\n\nApaixonado por informática, usou seu conhecimento para catalogar milagres eucarísticos de todo o mundo, evangelizando pela internet com simplicidade e alegria.",
+   "aplicacao": "A santidade não é algo distante ou de outra época. É possível ser jovem, viver no mundo digital e manter o coração voltado para o Céu por meio da Eucaristia.",
+   "festa": "12 de outubro (13 no Brasil)",
+   "epoca": "1991–2006",
+   "marcas": "Eucaristia|Jovens"
+  },
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "teresinha",
+   "titulo": "Santa Teresinha do Menino Jesus",
+   "citacao": "“No coração da Igreja, minha Mãe, eu serei o amor.”",
+   "texto": "Teresinha entrou no Carmelo de Lisieux aos quinze anos com o desejo ardente de amar a Jesus e salvar almas. Descobriu ali a “Pequena Via”: oferecer as coisas mais simples e ocultas do cotidiano com imenso amor.\n\nSua autobiografia, “História de uma Alma”, tocou milhões de fiéis. São João Paulo II a proclamou Doutora da Igreja em 1997.",
+   "aplicacao": "Não precisamos esperar gestos grandiosos para amar a Deus. Cada pequeno sacrifício feito com fé transforma a rotina em caminho de santidade.",
+   "festa": "1º de outubro",
+   "epoca": "1873–1897",
+   "marcas": "Doutores da Igreja|Jovens",
+   "foto": "50% 20%",
+   "credito": "Foto de Céline Martin. Domínio público."
+  },
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "agostinho",
+   "titulo": "Santo Agostinho",
+   "citacao": "“Fizeste-nos para Ti, e inquieto está o nosso coração enquanto não repousa em Ti.”",
+   "texto": "Antes de se converter, Agostinho buscou satisfação em filosofias, honras e prazeres, sempre acompanhado pelas lágrimas e orações de sua mãe, Santa Mônica.\n\nApós um encontro profundo com a Palavra de Deus, rendeu-se à graça de Cristo. Foi bispo de Hipona e escreveu obras como “Confissões”.",
+   "aplicacao": "Nenhum passado é grande demais para a misericórdia de Deus, e nenhum coração está perdido enquanto continua buscando a Verdade.",
+   "festa": "28 de agosto",
+   "epoca": "354–430",
+   "marcas": "Doutores da Igreja",
+   "foto": "72% 14%",
+   "credito": "Philippe de Champaigne. Domínio público."
+  },
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "tomas",
+   "titulo": "São Tomás de Aquino",
+   "citacao": "“Adoro-te com devoção, Divindade escondida.”",
+   "texto": "Frade dominicano, Tomás uniu fé e razão na “Suma Teológica”, uma das obras mais importantes do pensamento cristão.\n\nA tradição lhe atribui os hinos da festa de Corpus Christi, entre eles o que cantamos na bênção do Santíssimo, o “Tantum ergo”.",
+   "aplicacao": "O maior dos teólogos também se ajoelhava diante do sacrário. Estudar a fé e adorar a Deus são partes do mesmo amor.",
+   "festa": "28 de janeiro",
+   "epoca": "1225–1274",
+   "marcas": "Doutores da Igreja|Eucaristia",
+   "foto": "38% 30%",
+   "credito": "Diego Velázquez. Domínio público."
+  },
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "tarcisio",
+   "titulo": "São Tarcísio",
+   "citacao": "Preferiu entregar a própria vida a entregar o Corpo do Senhor.",
+   "texto": "Segundo a tradição, Tarcísio era um jovem da comunidade de Roma, no tempo das perseguições. Foi atacado enquanto levava a Eucaristia e morreu para protegê-la.\n\nO papa São Dâmaso lhe dedicou um epitáfio que o compara a Santo Estêvão. É o padroeiro dos acólitos e coroinhas.",
+   "aplicacao": "Ele nos pergunta com que cuidado nos aproximamos da comunhão. O que ele defendeu com a vida, nós recebemos a cada Missa.",
+   "festa": "15 de agosto",
+   "epoca": "Século III",
+   "marcas": "Mártires|Eucaristia|Jovens",
+   "foto": "20% 20%",
+   "credito": "Escultura de Alexandre Falguière, foto de Rama, Wikimedia Commons, CC BY-SA 2.0 FR, recortada."
+  },
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "ines",
+   "titulo": "Santa Inês",
+   "citacao": "“Ainda não apta para o suplício, já madura para a vitória.” (Santo Ambrósio)",
+   "texto": "Inês era ainda menina quando foi martirizada em Roma, por volta dos doze ou treze anos, por não renunciar a Cristo.\n\nSeu nome lembra o cordeiro, “agnus” em latim, com o qual costuma ser representada. É citada na Oração Eucarística I.",
+   "aplicacao": "A coragem da fé não depende da idade. Quem pertence a Cristo encontra n’Ele uma força que não vem de si.",
+   "festa": "21 de janeiro",
+   "epoca": "Início do século IV",
+   "marcas": "Mártires|Jovens",
+   "foto": "50% 28%",
+   "credito": "Domenichino. Domínio público."
+  },
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "inacio",
+   "titulo": "Santo Inácio de Antioquia",
+   "citacao": "“Sou trigo de Deus.”",
+   "texto": "Bispo de Antioquia, Inácio foi levado preso a Roma para ser morto pelas feras. No caminho, escreveu sete cartas às comunidades cristãs.\n\nNelas chama a Eucaristia de “remédio de imortalidade” e pede que os fiéis permaneçam unidos ao seu bispo.",
+   "aplicacao": "Ele viu a própria morte como oferta unida à de Cristo. Ensina-nos a fazer da vida inteira uma Eucaristia.",
+   "festa": "17 de outubro",
+   "epoca": "Morto por volta de 107",
+   "marcas": "Mártires|Eucaristia",
+   "foto": "55% 48%",
+   "credito": "Menológio de Basílio II. Domínio público."
+  },
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "francisco",
+   "titulo": "São Francisco de Assis",
+   "citacao": "“Louvado sejas, meu Senhor, com todas as tuas criaturas.”",
+   "texto": "Filho de um rico comerciante de Assis, Francisco renunciou a todos os bens ao ouvir o chamado de Cristo diante do crucifixo de São Damião.\n\nViveu o Evangelho com radicalidade, alegria e amor aos pobres e a toda a criação, e recebeu os estigmas da Paixão de Cristo.",
+   "aplicacao": "Convida-nos ao desapego das coisas passageiras e a encontrar a alegria na simplicidade e no serviço aos mais necessitados.",
+   "festa": "4 de outubro",
+   "epoca": "1181/82–1226",
+   "marcas": "Fundadores",
+   "foto": "50% 0%",
+   "credito": "Cimabue. Domínio público."
+  },
+  {
+   "categoria": "santos",
+   "secao": "santos",
+   "slug": "rafael",
+   "titulo": "São Rafael Arcanjo",
+   "citacao": "“Boa é a oração com o jejum, a esmola e a justiça.” (cf. Tb 12,8)",
+   "texto": "Enviado por Deus em resposta às orações de Tobit e Sara, Rafael acompanha o jovem Tobias com o nome de Azarias, protegendo-o na viagem e conduzindo-o à cura do pai e ao matrimônio santo.\n\nAo final da missão, revela quem é e ensina à família o valor da oração perseverante, da caridade e da gratidão.",
+   "aplicacao": "Ensina-nos a confiar na Providência: mesmo quando não percebemos, Deus envia o Seu auxílio para caminhar conosco.",
+   "festa": "29 de setembro",
+   "epoca": "Livro de Tobias",
+   "marcas": "Arcanjos",
+   "foto": "20% 4%",
+   "credito": "Oficina de Andrea del Verrocchio. Domínio público."
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "pedro",
+   "titulo": "São Pedro",
+   "citacao": "“Senhor, tu sabes tudo; tu sabes que te amo.” (Jo 21,17)",
+   "texto": "Simão era pescador em Cafarnaum. Jesus lhe deu um nome novo, Pedro, e as chaves do Reino. Negou o Mestre três vezes, chorou e foi perdoado.\n\nPrimeiro bispo de Roma, morreu mártir na perseguição de Nero. Segundo a tradição, pediu para ser crucificado de cabeça para baixo.",
+   "aplicacao": "Jesus não escolheu Pedro porque ele nunca cairia, mas porque saberia voltar.",
+   "festa": "29 de junho",
+   "epoca": "Pescador, primeiro papa",
+   "marcas": "Mártires",
+   "icone": "chaves"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "andre",
+   "titulo": "Santo André",
+   "citacao": "“Encontramos o Messias!” (Jo 1,41)",
+   "texto": "Discípulo de João Batista, foi dos primeiros a seguir Jesus. E a primeira coisa que fez foi levar o irmão até Ele.\n\nSegundo a tradição, evangelizou a Grécia e morreu em Patras, em uma cruz em forma de X.",
+   "aplicacao": "Pense em uma pessoa que você pode levar a Jesus, como André levou Pedro.",
+   "festa": "30 de novembro",
+   "epoca": "Pescador, irmão de Pedro",
+   "marcas": "Mártires",
+   "icone": "cruzx"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "tiago-maior",
+   "titulo": "São Tiago Maior",
+   "citacao": "“Podemos.” (Mt 20,22)",
+   "texto": "Com Pedro e João, viu a Transfiguração e a agonia no Horto. Jesus chamou os dois irmãos de “filhos do trovão”.\n\nFoi o primeiro dos Doze a morrer mártir, por ordem de Herodes Agripa (At 12,2). Seu túmulo é venerado em Compostela, destino de peregrinos há séculos.",
+   "aplicacao": "Quem caminha até Compostela leva uma concha. O que você leva na sua estrada?",
+   "festa": "25 de julho",
+   "epoca": "Filho de Zebedeu, irmão de João",
+   "marcas": "Mártires",
+   "icone": "concha"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "joao",
+   "titulo": "São João",
+   "citacao": "“Deus é amor.” (1Jo 4,8)",
+   "texto": "Reclinou a cabeça sobre o peito de Jesus na Última Ceia e ficou ao pé da cruz, onde recebeu Maria em sua casa.\n\nA tradição lhe atribui o quarto Evangelho, três cartas e o Apocalipse. É o único dos Doze que, segundo a tradição, não morreu mártir.",
+   "aplicacao": "João ficou quando os outros fugiram. O amor se prova em permanecer.",
+   "festa": "27 de dezembro",
+   "epoca": "Evangelista, o discípulo amado",
+   "icone": "aguia"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "filipe",
+   "titulo": "São Filipe",
+   "citacao": "“Senhor, mostra-nos o Pai.” (Jo 14,8)",
+   "texto": "Chamado por Jesus, foi logo procurar Natanael: “Vem e vê”. Foi a ele que Jesus perguntou onde comprariam pão para a multidão.\n\nNa Última Ceia, pediu para ver o Pai e ouviu: “Quem me viu, viu o Pai”.",
+   "aplicacao": "“Vem e vê” ainda é o melhor convite que se pode fazer.",
+   "festa": "3 de maio",
+   "epoca": "De Betsaida",
+   "marcas": "Mártires",
+   "icone": "paes"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "bartolomeu",
+   "titulo": "São Bartolomeu",
+   "citacao": "“Tu és o Filho de Deus, tu és o Rei de Israel.” (Jo 1,49)",
+   "texto": "Desconfiou que algo bom pudesse vir de Nazaré. Jesus viu nele um israelita sem falsidade.\n\nSegundo a tradição, pregou no Oriente e foi martirizado na Armênia.",
+   "aplicacao": "Leve a Jesus também as suas dúvidas sinceras. Ele as recebe bem.",
+   "festa": "24 de agosto",
+   "epoca": "Tradicionalmente identificado com Natanael",
+   "marcas": "Mártires",
+   "icone": "faca"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "tome",
+   "titulo": "São Tomé",
+   "citacao": "“Meu Senhor e meu Deus!” (Jo 20,28)",
+   "texto": "Não estava com os outros quando o Ressuscitado apareceu e quis ver as marcas dos cravos. Oito dias depois, Jesus as mostrou a ele.\n\nDe sua dúvida nasceu uma das mais belas profissões de fé do Evangelho. A tradição conta que levou a fé até a Índia.",
+   "aplicacao": "Muitos fiéis rezam essas palavras em silêncio na hora da elevação.",
+   "festa": "3 de julho",
+   "epoca": "Chamado Dídimo, o Gêmeo",
+   "marcas": "Mártires",
+   "icone": "lanca"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "mateus",
+   "titulo": "São Mateus",
+   "citacao": "“Segue-me.” (Mt 9,9)",
+   "texto": "Estava sentado na coletoria quando Jesus passou e o chamou. Levantou-se, o seguiu e ofereceu um banquete com outros pecadores.\n\nA tradição lhe atribui o primeiro Evangelho, que mostra em Jesus o cumprimento das promessas feitas a Israel.",
+   "aplicacao": "Ninguém é tão mal visto que Jesus não possa parar diante dele.",
+   "festa": "21 de setembro",
+   "epoca": "Cobrador de impostos, evangelista",
+   "marcas": "Mártires",
+   "icone": "livro"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "tiago-menor",
+   "titulo": "São Tiago Menor",
+   "citacao": "“A fé sem obras é morta.” (cf. Tg 2,26)",
+   "texto": "O Evangelho o chama de filho de Alfeu. A tradição latina o identifica com o Tiago que guiou a comunidade de Jerusalém.\n\nA mesma tradição lhe atribui a Carta de Tiago, que fala da unção dos enfermos (Tg 5,14) e do cuidado com os pobres.",
+   "aplicacao": "Escolha hoje uma obra pequena que torne visível a sua fé.",
+   "festa": "3 de maio",
+   "epoca": "Filho de Alfeu",
+   "marcas": "Mártires",
+   "icone": "bastao"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "judas-tadeu",
+   "titulo": "São Judas Tadeu",
+   "citacao": "“Senhor, por que te manifestarás a nós e não ao mundo?” (cf. Jo 14,22)",
+   "texto": "Não deve ser confundido com Judas Iscariotes. Na Última Ceia, fez a Jesus uma pergunta sobre como Ele se revelaria.\n\nA tradição lhe atribui a breve Carta de Judas. É um dos santos mais invocados no Brasil, em especial no dia 28 de cada mês.",
+   "aplicacao": "Quando tudo parecer sem saída, peça ajuda. Ninguém precisa rezar sozinho.",
+   "festa": "28 de outubro",
+   "epoca": "Padroeiro das causas impossíveis",
+   "marcas": "Mártires",
+   "icone": "medalha"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "simao",
+   "titulo": "São Simão",
+   "citacao": "Escolhido pelo nome entre os Doze (cf. Lc 6,15)",
+   "texto": "Seu apelido indica zelo ardente pela Lei ou ligação com o movimento dos zelotas. Pouco mais se sabe dele.\n\nA tradição une o seu martírio ao de São Judas Tadeu, e por isso os dois são celebrados no mesmo dia.",
+   "aplicacao": "Quase tudo sobre ele ficou escondido. Deus conhece o bem que ninguém registra.",
+   "festa": "28 de outubro",
+   "epoca": "Chamado o Zelota",
+   "marcas": "Mártires",
+   "icone": "serra"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "matias",
+   "titulo": "São Matias",
+   "citacao": "“A sorte caiu em Matias.” (cf. At 1,26)",
+   "texto": "Tinha acompanhado Jesus desde o batismo de João. Depois da Ascensão, os apóstolos rezaram e ele foi escolhido para completar os Doze.\n\nTornou-se, com eles, testemunha da Ressurreição.",
+   "aplicacao": "Matias seguiu Jesus por anos sem cargo algum. A fidelidade vem antes da missão.",
+   "festa": "14 de maio",
+   "epoca": "Escolhido no lugar de Judas Iscariotes",
+   "marcas": "Mártires",
+   "icone": "sorte"
+  },
+  {
+   "categoria": "santos",
+   "secao": "apostolos",
+   "slug": "paulo",
+   "titulo": "São Paulo",
+   "citacao": "“Já não sou eu que vivo, é Cristo que vive em mim.” (Gl 2,20)",
+   "texto": "Não foi um dos Doze. Perseguia os cristãos quando o Ressuscitado lhe apareceu no caminho de Damasco.\n\nFundou comunidades por todo o Mediterrâneo e escreveu cartas que lemos na Missa. Morreu mártir em Roma, decapitado, segundo a tradição. Sua conversão é celebrada em 25 de janeiro.",
+   "aplicacao": "Nenhuma história está decidida antes do encontro com Cristo.",
+   "festa": "29 de junho",
+   "epoca": "Apóstolo dos gentios",
+   "marcas": "Mártires",
+   "icone": "espada"
+  }
+ ],
+ "oracoes": [
+  {
+   "categoria": "oracoes",
+   "secao": "essenciais",
+   "slug": "sinal",
+   "titulo": "Sinal da Cruz",
+   "referencia": "Ao começar e terminar o dia, a oração e as refeições",
+   "texto": "Em nome do Pai, e do Filho, e do Espírito Santo. Amém.",
+   "aplicacao": "Traçamos sobre o corpo a cruz de Cristo e professamos a Trindade. É a mais breve profissão de fé, e lembra o nosso Batismo."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "essenciais",
+   "slug": "painosso",
+   "titulo": "Pai-Nosso",
+   "referencia": "A oração que o próprio Senhor ensinou",
+   "texto": "Pai nosso, que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino; seja feita a vossa vontade, assim na terra como no céu.\n\nO pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal. Amém.",
+   "aplicacao": "Está em Mateus 6,9-13 e Lucas 11,2-4. São sete pedidos: os três primeiros se voltam para Deus, e os quatro últimos apresentam as nossas necessidades (CIC, 2803)."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "essenciais",
+   "slug": "avemaria",
+   "titulo": "Ave-Maria",
+   "referencia": "No Terço e em qualquer momento do dia",
+   "texto": "Ave Maria, cheia de graça, o Senhor é convosco; bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus.\n\nSanta Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém.",
+   "aplicacao": "A primeira parte une a saudação do anjo Gabriel (Lc 1,28) à de Isabel (Lc 1,42). A segunda é a súplica da Igreja pela sua intercessão."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "essenciais",
+   "slug": "gloria",
+   "titulo": "Glória ao Pai",
+   "referencia": "Ao final dos salmos e de cada dezena do Terço",
+   "texto": "Glória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre. Amém.",
+   "aplicacao": "É um louvor gratuito, sem nenhum pedido. Rezamos simplesmente porque Deus é Deus."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "essenciais",
+   "slug": "credo",
+   "titulo": "Credo",
+   "referencia": "No início do Terço e na renovação da fé",
+   "texto": "Creio em Deus Pai todo-poderoso, criador do céu e da terra; e em Jesus Cristo, seu único Filho, nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos.\n\nCreio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém.",
+   "aplicacao": "Este é o Símbolo dos Apóstolos, antigo símbolo batismal da Igreja de Roma. Resume a fé recebida dos apóstolos."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "essenciais",
+   "slug": "contricao",
+   "titulo": "Ato de Contrição",
+   "referencia": "Na Confissão e no exame de consciência",
+   "texto": "Meu Deus, eu me arrependo, de todo o coração, de vos ter ofendido, porque sois tão bom e amável. Prometo, com a vossa graça, esforçar-me para ser bom. Meu Jesus, misericórdia!",
+   "aplicacao": "A contrição é a dor da alma pelo pecado, com o propósito de não tornar a pecar (CIC, 1451). Esta é uma das fórmulas mais usadas no Brasil."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "marianas",
+   "slug": "salve",
+   "titulo": "Salve-Rainha",
+   "referencia": "Ao final do Terço",
+   "texto": "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos, os degredados filhos de Eva. A vós suspiramos, gemendo e chorando neste vale de lágrimas.\n\nEia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei, e depois deste desterro mostrai-nos Jesus, bendito fruto do vosso ventre, ó clemente, ó piedosa, ó doce sempre Virgem Maria.\n\nRogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo. Amém.",
+   "aplicacao": "Antífona medieval, cantada há séculos ao fim do dia. O pedido central é um só: “mostrai-nos Jesus”."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "marianas",
+   "slug": "angelus",
+   "titulo": "Angelus",
+   "referencia": "Às 6h, ao meio-dia e às 18h",
+   "texto": "O anjo do Senhor anunciou a Maria. E ela concebeu do Espírito Santo. Ave Maria…\n\nEis aqui a serva do Senhor. Faça-se em mim segundo a vossa palavra. Ave Maria…\n\nE o Verbo se fez carne. E habitou entre nós. Ave Maria…\n\nRogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo.\n\nInfundi, Senhor, em nossos corações a vossa graça, para que, conhecendo pela anunciação do anjo a encarnação de vosso Filho, cheguemos, por sua paixão e cruz, à glória da ressurreição. Por Cristo, nosso Senhor. Amém.",
+   "aplicacao": "Três pausas no dia para recordar que Deus se fez homem. As respostas estão em negrito. No Tempo Pascal, reza-se no lugar dele o Regina Caeli."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "marianas",
+   "slug": "lembrai",
+   "titulo": "Lembrai-vos",
+   "referencia": "Nas horas de aflição",
+   "texto": "Lembrai-vos, ó piíssima Virgem Maria, que nunca se ouviu dizer que algum daqueles que têm recorrido à vossa proteção, implorado a vossa assistência e reclamado o vosso socorro fosse por vós desamparado.\n\nAnimado eu, pois, com igual confiança, a vós, Virgem entre todas singular, como a Mãe recorro, de vós me valho e, gemendo sob o peso dos meus pecados, me prostro a vossos pés. Não desprezeis as minhas súplicas, ó Mãe do Filho de Deus humanado, mas dignai-vos de as ouvir propícia e de me alcançar o que vos rogo. Amém.",
+   "aplicacao": "Conhecida como Memorare e tradicionalmente ligada a São Bernardo de Claraval."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "dia",
+   "slug": "anjo",
+   "titulo": "Santo Anjo",
+   "referencia": "Ao acordar e antes de dormir",
+   "texto": "Santo Anjo do Senhor, meu zeloso guardador, se a ti me confiou a piedade divina, sempre me rege, me guarda, me governa e me ilumina. Amém.",
+   "aplicacao": "Desde o início até a morte, a vida humana é cercada pela proteção dos anjos (CIC, 336)."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "dia",
+   "slug": "espirito",
+   "titulo": "Vinde, Espírito Santo",
+   "referencia": "Antes de estudar, trabalhar ou decidir",
+   "texto": "Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor. Enviai o vosso Espírito e tudo será criado, e renovareis a face da terra.\n\nÓ Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, fazei que apreciemos retamente todas as coisas segundo o mesmo Espírito e gozemos sempre da sua consolação. Por Cristo, Senhor nosso. Amém.",
+   "aplicacao": "Uma boa oração para abrir o estudo da Bíblia: o mesmo Espírito que inspirou o texto ajuda a compreendê-lo."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "dia",
+   "slug": "miguel",
+   "titulo": "São Miguel Arcanjo",
+   "referencia": "Nas tentações e no combate espiritual",
+   "texto": "São Miguel Arcanjo, defendei-nos no combate, sede o nosso refúgio contra as maldades e ciladas do demônio. Ordene-lhe Deus, instantemente o pedimos, e vós, príncipe da milícia celeste, pela virtude divina, precipitai no inferno a satanás e a todos os espíritos malignos que andam pelo mundo para perder as almas. Amém.",
+   "aplicacao": "Oração associada ao papa Leão XIII. O nome Miguel significa “Quem como Deus?”."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "dia",
+   "slug": "alma",
+   "titulo": "Alma de Cristo",
+   "referencia": "Depois da comunhão",
+   "texto": "Alma de Cristo, santificai-me. Corpo de Cristo, salvai-me. Sangue de Cristo, inebriai-me. Água do lado de Cristo, lavai-me. Paixão de Cristo, confortai-me.\n\nÓ bom Jesus, ouvi-me. Dentro de vossas chagas, escondei-me. Não permitais que me separe de vós. Do espírito maligno, defendei-me. Na hora da minha morte, chamai-me e mandai-me ir para vós, para que com os vossos santos vos louve por todos os séculos dos séculos. Amém.",
+   "aplicacao": "Oração do século XIV, muito querida por Santo Inácio de Loyola. Ajuda a fazer silêncio depois de receber a Eucaristia."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "dia",
+   "slug": "mesa",
+   "titulo": "Bênção da mesa",
+   "referencia": "Antes das refeições",
+   "texto": "Abençoai-nos, Senhor, a nós e a estes alimentos que recebemos de vossa bondade. Por Cristo, nosso Senhor. Amém.",
+   "aplicacao": "Agradecer antes de comer educa o coração para reconhecer que tudo é dom. É também a forma mais simples de rezar em família."
+  },
+  {
+   "categoria": "oracoes",
+   "secao": "dia",
+   "slug": "jesus",
+   "titulo": "Oração de Jesus",
+   "referencia": "No trânsito, na espera, ao respirar",
+   "texto": "Senhor Jesus Cristo, Filho de Deus, tende piedade de mim, pecador.",
+   "aplicacao": "Vem da tradição dos monges do Oriente e une o cego de Jericó ao publicano do Evangelho (CIC, 2616). Repita devagar, no ritmo da respiração."
+  }
+ ],
+ "textoSecoes": {
+  "essenciais": "As que todo católico aprende primeiro, e que nunca se esgotam.",
+  "marianas": "Antífonas e súplicas à Mãe de Deus.",
+  "dia": "Do amanhecer ao fim da noite."
+ },
+ "reflexoes": [
+  {
+   "categoria": "reflexoes",
+   "secao": "reflexoes",
+   "slug": "tobias",
+   "titulo": "A Providência silenciosa no Livro de Tobias",
+   "rotulo": "Sagrada Escritura",
+   "chamada": "Deus muitas vezes age de modo discreto em nossa rotina, assim como São Rafael caminhou ao lado de Tobias.",
+   "texto": "Ao longo do Livro de Tobias, vemos duas famílias passando por dores profundas: a cegueira de Tobit e a humilhação de Sara. Ambas clamam ao Senhor, e a resposta divina já estava a caminho.\n\nMuitas vezes desejamos que Deus mude nossa situação imediatamente. Mas a Escritura nos educa a confiar no tempo da graça: Deus une as histórias, cura as feridas e transforma a prova em testemunho de louvor."
+  },
+  {
+   "categoria": "reflexoes",
+   "secao": "reflexoes",
+   "slug": "eucaristia",
+   "titulo": "Por que a Eucaristia é fonte e ápice da vida cristã?",
+   "rotulo": "Catecismo",
+   "chamada": "Não é apenas um símbolo: na Santa Missa, Cristo se entrega inteiro em Corpo, Sangue, Alma e Divindade.",
+   "texto": "O Catecismo da Igreja Católica (CIC, 1324) ensina que a Eucaristia é “fonte e ápice de toda a vida cristã”. Todos os outros sacramentos, assim como os ministérios e obras de apostolado, estão unidos a ela.\n\nQuando compreendemos quem está presente no altar, a Missa deixa de ser obrigação dominical e se torna o encontro mais aguardado da semana, nossa verdadeira estrada para o céu."
+  },
+  {
+   "categoria": "reflexoes",
+   "secao": "reflexoes",
+   "slug": "silencio",
+   "titulo": "O silêncio como porta de entrada para Deus",
+   "rotulo": "Oração",
+   "chamada": "Em meio ao excesso de notificações e pressa, cinco minutos de silêncio sincero mudam o rumo do dia.",
+   "texto": "O profeta Elias não encontrou Deus no vendaval nem no terremoto, mas na brisa suave. O ruído constante do mundo abafa a voz da consciência e nos impede de perceber os convites sutis da graça.\n\nComece pequeno: desligue o celular antes de dormir, abra um trecho do Evangelho e fique alguns instantes em silêncio diante do Senhor."
+  },
+  {
+   "categoria": "reflexoes",
+   "secao": "reflexoes",
+   "slug": "fidelidades",
+   "titulo": "Pequenas fidelidades no ordinário",
+   "rotulo": "Dia a Dia",
+   "chamada": "A santidade se constrói no trabalho bem feito, na paciência no trânsito e no cuidado com a família.",
+   "texto": "Inspirados por Santa Teresinha, podemos transformar qualquer tarefa cotidiana em oração. Arrumar a casa, responder com mansidão a quem está irritado e cumprir nossos deveres com excelência são ofertas reais ao Senhor.\n\nDeus não nos cobra grandes palcos; Ele deseja um coração fiel nas pequenas escolhas de hoje."
+  }
+ ],
+ "tercos": [
+  {
+   "slug": "santo-terco",
+   "titulo": "O Santo Terço",
+   "duracao": "5 dezenas, cerca de 20 minutos",
+   "chamada": "Os vinte mistérios da vida de Cristo, com o fruto de cada um.",
+   "introducao": "Uma oração simples e profunda: enquanto os lábios repetem a Ave-Maria, o coração percorre a vida de Jesus com os olhos de sua Mãe.",
+   "dica_titulo": "Se você está começando",
+   "dica_texto": "Não precisa rezar tudo de uma vez. Comece por uma dezena por dia e, quando a mente se distrair, volte ao mistério com calma. A distração não anula a oração.",
+   "oracoes": [
+    "sinal",
+    "credo",
+    "painosso",
+    "avemaria",
+    "gloria",
+    "salve"
+   ],
+   "passos": [
+    {
+     "quando": "Na cruz",
+     "faz": "Faça o Sinal da Cruz e reze o Credo.",
+     "conta": "cruz"
+    },
+    {
+     "quando": "Na primeira conta grande",
+     "faz": "Reze um Pai-Nosso.",
+     "conta": "g1"
+    },
+    {
+     "quando": "Nas três contas pequenas",
+     "faz": "Reze três Ave-Marias, pedindo fé, esperança e caridade. Termine com o Glória.",
+     "conta": "p3"
+    },
+    {
+     "quando": "Na conta grande antes da medalha",
+     "faz": "Anuncie o primeiro mistério, leia a passagem, faça uma pausa e reze um Pai-Nosso.",
+     "conta": "g2"
+    },
+    {
+     "quando": "Nas dez contas pequenas",
+     "faz": "Reze dez Ave-Marias, meditando o mistério. Não tenha pressa.",
+     "conta": "dezena"
+    },
+    {
+     "quando": "Na conta grande seguinte",
+     "faz": "Reze o Glória e a oração de Fátima. Depois anuncie o próximo mistério e reze o Pai-Nosso. Repita até completar as cinco dezenas.\n\nÓ meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o céu e socorrei principalmente as que mais precisarem.",
+     "conta": "demais"
+    },
+    {
+     "quando": "Na medalha, ao terminar",
+     "faz": "Agradeça, reze a Salve-Rainha e encerre com o Sinal da Cruz.",
+     "conta": "medalha"
+    }
+   ],
+   "meditacoes": []
+  },
+  {
+   "slug": "misericordia",
+   "titulo": "Terço da Divina Misericórdia",
+   "duracao": "5 dezenas, cerca de 10 minutos",
+   "chamada": "A oração confiada a Santa Faustina, para a hora da Misericórdia.",
+   "introducao": "Oração registrada por Santa Faustina Kowalska em seu diário, em 1935. Usa o terço comum e oferece ao Pai a Paixão do Filho pelo mundo inteiro.",
+   "dica_titulo": "Quando rezar",
+   "dica_texto": "Às três da tarde, a hora da morte de Jesus, chamada de hora da Misericórdia. Também como novena, da Sexta-feira Santa até o Domingo da Divina Misericórdia, o segundo da Páscoa, e junto aos doentes e agonizantes.",
+   "oracoes": [
+    "sinal",
+    "painosso",
+    "avemaria",
+    "credo"
+   ],
+   "passos": [
+    {
+     "quando": "Na cruz",
+     "faz": "Faça o Sinal da Cruz.",
+     "conta": "cruz"
+    },
+    {
+     "quando": "Na primeira conta grande",
+     "faz": "Se quiser, reze três vezes esta invocação.\n\nÓ Sangue e Água, que jorrastes do Coração de Jesus como fonte de misericórdia para nós, eu confio em Vós!",
+     "conta": "g1"
+    },
+    {
+     "quando": "Nas três contas pequenas",
+     "faz": "Reze um Pai-Nosso, uma Ave-Maria e o Credo.",
+     "conta": "p3"
+    },
+    {
+     "quando": "Na conta grande antes da medalha",
+     "faz": "Reze a oração de oferecimento.\n\nEterno Pai, eu Vos ofereço o Corpo e o Sangue, a Alma e a Divindade de Vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro.",
+     "conta": "g2"
+    },
+    {
+     "quando": "Nas dez contas pequenas",
+     "faz": "Em cada uma, reze:\n\nPela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro.",
+     "conta": "dezena"
+    },
+    {
+     "quando": "Na conta grande seguinte",
+     "faz": "Repita “Eterno Pai, eu Vos ofereço…” e siga assim até completar as cinco dezenas.",
+     "conta": "demais"
+    },
+    {
+     "quando": "Na medalha, ao terminar",
+     "faz": "Reze três vezes a invocação final e faça o Sinal da Cruz.\n\nDeus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro.",
+     "conta": "medalha"
+    }
+   ],
+   "meditacoes": [
+    {
+     "titulo": "Oferecemos",
+     "texto": "Unimo-nos ao sacrifício de Cristo, presente em cada Missa. Não apresentamos ao Pai os nossos méritos, mas os do seu Filho."
+    },
+    {
+     "titulo": "Suplicamos",
+     "texto": "Pedimos “por nós e pelo mundo inteiro”. A oração sai do nosso círculo e alcança até quem não reza."
+    },
+    {
+     "titulo": "Confiamos",
+     "texto": "“Jesus, eu confio em Vós” é a frase da imagem pedida a Santa Faustina. A confiança é o coração desta devoção."
+    }
+   ]
+  },
+  {
+   "slug": "sete-dores",
+   "titulo": "Coroa das Sete Dores",
+   "duracao": "7 grupos de 7, cerca de 15 minutos",
+   "chamada": "Sete momentos em que Maria sofreu unida ao Filho.",
+   "introducao": "Acompanha Maria em sete momentos de sofrimento ao lado de Jesus. A devoção foi difundida pela Ordem dos Servos de Maria.",
+   "dica_titulo": "Quando rezar",
+   "dica_texto": "Em especial às sextas-feiras, na Quaresma e em 15 de setembro, memória de Nossa Senhora das Dores. É uma oração de companhia para quem vive o luto ou cuida de alguém que sofre.",
+   "oracoes": [
+    "sinal",
+    "contricao",
+    "painosso",
+    "avemaria"
+   ],
+   "passos": [
+    {
+     "quando": "Na cruz",
+     "faz": "Faça o Sinal da Cruz e reze o Ato de Contrição.",
+     "conta": "cruz"
+    },
+    {
+     "quando": "Na primeira conta grande",
+     "faz": "Anuncie a primeira dor, leia a passagem e reze um Pai-Nosso.",
+     "conta": "g2"
+    },
+    {
+     "quando": "Nas sete contas pequenas",
+     "faz": "Reze sete Ave-Marias, meditando aquela dor.",
+     "conta": "dezena"
+    },
+    {
+     "quando": "Na conta grande seguinte",
+     "faz": "Anuncie a próxima dor e reze o Pai-Nosso. Repita até completar as sete.",
+     "conta": "demais"
+    },
+    {
+     "quando": "Nas três contas junto à cruz",
+     "faz": "Reze três Ave-Marias em honra das lágrimas de Nossa Senhora.",
+     "conta": "p3"
+    },
+    {
+     "quando": "Na medalha, ao terminar",
+     "faz": "Encerre com a invocação e o Sinal da Cruz.\n\nRogai por nós, Virgem dolorosíssima, para que sejamos dignos das promessas de Cristo.",
+     "conta": "medalha"
+    }
+   ],
+   "meditacoes": [
+    {
+     "titulo": "A profecia de Simeão",
+     "referencia": "Lucas 2,34-35",
+     "texto": "No Templo, Maria ouve que uma espada traspassará a sua alma."
+    },
+    {
+     "titulo": "A fuga para o Egito",
+     "referencia": "Mateus 2,13-15",
+     "texto": "De noite, a família parte para salvar a vida do Menino."
+    },
+    {
+     "titulo": "A perda de Jesus no Templo",
+     "referencia": "Lucas 2,41-50",
+     "texto": "Três dias de busca aflita até reencontrar o Filho."
+    },
+    {
+     "titulo": "O encontro no caminho do Calvário",
+     "referencia": "Tradição da Via-Sacra (cf. Lucas 23,27)",
+     "texto": "Mãe e Filho se olham no meio da multidão."
+    },
+    {
+     "titulo": "Maria aos pés da cruz",
+     "referencia": "João 19,25-27",
+     "texto": "Ela permanece de pé enquanto Jesus entrega a vida."
+    },
+    {
+     "titulo": "Jesus é descido da cruz",
+     "referencia": "cf. João 19,38",
+     "texto": "Maria recebe nos braços o corpo do Filho."
+    },
+    {
+     "titulo": "O sepultamento de Jesus",
+     "referencia": "João 19,40-42",
+     "texto": "O túmulo se fecha, e a fé de Maria espera."
+    }
+   ]
+  }
+ ],
+ "tobias": {
+  "resumo": "Revela a ação amorosa dos santos anjos e o valor da família santificada. A história retrata dois lares israelitas fiéis no exílio da Assíria, mostrando que Deus nunca abandona os que praticam a oração sincera, o jejum e a esmola.\n\nA providência do Altíssimo se manifesta de modo visível através do Arcanjo São Rafael, remédio de Deus e protetor dos viajantes, conduzindo a história do sofrimento à cura e demonstrando que a caridade para com os vivos e os mortos tem imenso valor aos olhos do Senhor.",
+  "caps": [
+   "A Fidelidade na Provação e a Caridade no Exílio",
+   "A Provação da Cegueira e a Paciência na Dor",
+   "O Clamor na Dor e a Providência Divina",
+   "Os Conselhos de um Pai e o Caminho da Sabedoria",
+   "O Guia e a Proteção do Santo Anjo",
+   "O Peixe no Rio Tigre e o Plano de Cura",
+   "Tobias conhece sua esposa",
+   "A Noite de Núpcias, a Oração e a Libertação",
+   "A retirada da herança",
+   "A Ansiedade dos Pais e a Despedida Abençoada",
+   "A Restauração da Visão e o Reencontro Abençoado",
+   "A Revelação de São Rafael e a Missão dos Anjos",
+   "O Cântico de Louvor",
+   "O Fim da Jornada, a Fé que Persevera e a Herança do Bem"
+  ],
+  "t14": [
+   "Depois de cantar o louvor a Deus pela cura da sua cegueira e pela alegria do casamento de seu filho, Tobit vive ainda muitos anos em profunda paz e felicidade, vendo crescerem seus netos. Ao sentir que o momento da sua partida deste mundo está chegando, ele chama novamente seu filho Tobias e os netos para uma última conversa.",
+   "Tobit termina o seu cântico de louvor e passa o resto de seus dias em paz, morrendo aos cento e doze anos de idade em Nínive e recebendo um sepultamento honroso. Antes de morrer, já muito idoso, ele chama seu filho Tobias e os sete filhos deste para dar suas últimas recomendações. Tobit ordena que, assim que sepultarem a ele e à sua mãe Ana, a família abandone a cidade de Nínive e vá para a Média, pois ele tem absoluta certeza de que se cumprirão as palavras dos profetas sobre a destruição daquela cidade pagã e corrupta, bem como a futura reconstrução do Templo de Jerusalém. Por fim, ele exorta os filhos e netos a servirem a Deus com sinceridade, a praticarem o bem e a esmola, a ensinarem seus filhos a fazerem o mesmo e a sempre louvarem ao Senhor de todo o coração e com todas as suas forças.",
+   "Ao recordar as profecias sobre a queda de Nínive, anunciadas por profetas como Naum e Jonas, e a restauração de Jerusalém, Tobit demonstra uma fé madura que enxerga a história com os olhos de Deus. Ele sabe que os impérios humanos e as cidades construídas sobre a injustiça e a violência são passageiros, enquanto a Palavra de Deus permanece eterna. A sua preocupação em mandar a família sair de Nínive não nasce do medo, mas da prudência espiritual de quem quer proteger os seus descendentes da corrupção moral e da ruína iminente.",
+   "A Igreja Católica ensina no Catecismo que os pais são os primeiros e principais educadores da fé de seus filhos, tendo a missão sagrada de transmitir-lhes pelo exemplo e pela palavra o amor a Deus e ao próximo (CIC, 2221; CIC, 2223). Tobit cumpre essa missão até o último suspiro, transformando sua despedida em uma catequese viva sobre a caridade e a fidelidade.",
+   "Para a nossa vida cristã hoje, essa passagem nos convida a refletir sobre a herança espiritual que estamos construindo dentro da nossa casa. Muitas pessoas gastam toda a vida preocupadas apenas em deixar herança para os filhos, mas esquecem de transmitir a fé, a honestidade e o coração generoso para com os necessitados. O exemplo de Tobit nos lembra que o verdadeiro legado de uma vida bem vivida é formar uma família que ame a Deus, que pratique a misericórdia no dia a dia e que saiba discernir o que é passageiro neste mundo daquilo que tem valor para a eternidade.",
+   "Após a morte de Tobit, Tobias e Sara lhe dão um enterro digno. Algum tempo depois, quando sua mãe Ana também falece, Tobias a sepulta ao lado do marido. Cumprindo fielmente a ordem recebida do pai, Tobias parte com sua esposa Sara e seus filhos para Ecbátana, na Média, indo morar com seus sogros, Raguel e Edna. Lá, Tobias cuida com imenso carinho e respeito de seus sogros na velhice deles, dando-lhes também um sepultamento honroso quando falecem e herdando seus bens. Tobias vive em paz e felicidade até os cento e dezessete anos de idade, e antes de morrer ainda tem a alegria de ouvir a notícia da destruição de Nínive, comprovando a verdade das palavras proféticas de seu pai e bendizendo a Deus pelo seu povo.",
+   "O desfecho do livro fecha com chave de ouro a trajetória exemplar de Tobias. Ele honrou seu pai e sua mãe até o fim e estendeu esse mesmo cuidado filial aos pais de sua esposa, Raguel e Edna. Na tradição bíblica e na doutrina da Igreja, o amor conjugal une duas famílias, e o respeito e a assistência aos sogros na velhice são expressões autênticas da caridade familiar e do cumprimento do quarto mandamento (CIC, 2218).",
+   "A longevidade de Tobias e a paz com que encerra seus dias são sinais bíblicos da bênção de Deus sobre quem viveu na justiça e na obediência. O cumprimento da queda de Nínive confirma que o Senhor dirige a história com sabedoria e justiça: o mal não prevalece para sempre, e aqueles que confiam no Senhor veem a Sua fidelidade se realizar.",
+   "Na nossa caminhada cotidiana, esse final nos enche de esperança e serenidade. Ele nos mostra que a obediência aos bons conselhos recebidos na família, o cuidado carinhoso com os idosos e a perseverança no bem trazem paz verdadeira para o coração. A história de Tobias ensina que, mesmo quando atravessamos vales escuros, doenças ou incertezas, quem permanece fiel a Deus e pratica a caridade colhe frutos duradouros de bênção para si e para toda a sua família."
+  ]
+ }
+}
