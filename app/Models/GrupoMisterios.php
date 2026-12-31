@@ -24,6 +24,11 @@ class GrupoMisterios extends Model
         return collect(self::DIAS)->only(explode(',', $this->dias))->join(', ', ' e ');
     }
 
+    public static function deHoje(): ?self
+    {
+        return self::all()->first->rezadoHoje();
+    }
+
     public function rezadoHoje(): bool
     {
         return in_array(['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'][now()->dayOfWeek], explode(',', $this->dias), true);

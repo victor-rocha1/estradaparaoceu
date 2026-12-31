@@ -23,4 +23,15 @@ class Livro extends Model
     {
         return route('biblia.livro', $this->slug);
     }
+
+    public function nomeNoPainel(): string
+    {
+        return $this->nome;
+    }
+
+    /** A edição do próprio livro. Os capítulos ficam em painel.capitulos. */
+    public function urlNoPainel(): string
+    {
+        return route('painel.livros.editar', $this->slug);
+    }
 }

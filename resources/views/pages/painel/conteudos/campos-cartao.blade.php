@@ -1,0 +1,2 @@
+<div class="dupla"><x-painel.campo nome="marcador" rotulo="Destaque do cartão" :valor="$item->marcador" ajuda="Exemplo: 325 ou Lc 15" maxlength="40" /><x-painel.campo nome="rodape" rotulo="Linha pequena do cartão" :valor="$item->rodape" maxlength="190" /></div>
+<x-painel.campo nome="rotulo" rotulo="Linha acima do título, na leitura" :valor="$item->rotulo" ajuda="Exemplo: Dogma, Parábola ou a data da festa" maxlength="60" />

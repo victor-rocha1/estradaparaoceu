@@ -11,6 +11,11 @@ class Foto extends Model
 
     protected $attributes = ['posicao' => '50% 20%'];
 
+    public function url(): string
+    {
+        return asset('storage/'.$this->arquivo);
+    }
+
     public function conteudos(): HasMany
     {
         return $this->hasMany(Conteudo::class);

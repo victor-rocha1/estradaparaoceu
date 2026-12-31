@@ -41,7 +41,8 @@
 ## Regras de trabalho
 - Commits em português, `tipo(escopo): descrição`, só na identidade Git configurada, sem co-autores nem assinatura de IA.
 - Commits direto na `main`, por pedido do Victor (31/12/2026). Só entra commit com os testes passando.
-- Push e deploy só com aprovação do Victor.
+- Push da `main` para o GitHub a cada história concluída, autorizado pelo Victor em 31/12/2026. Nunca forçar.
+- Deploy só com aprovação do Victor.
 - Segredos só no `.env`. O `.env.example` traz só os nomes.
 
 ## Critérios de pronto

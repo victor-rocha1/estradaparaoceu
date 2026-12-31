@@ -1,0 +1,1 @@
+<div class="dupla"><x-painel.campo nome="link_texto" rotulo="Botão no fim da leitura" :valor="$item->link_texto" ajuda="Opcional. Exemplo: Conhecer os apóstolos" maxlength="80" /><x-painel.campo nome="link_destino" rotulo="Endereço do botão" :valor="$item->link_destino" ajuda="Uma página deste site. Exemplo: /missa" maxlength="120" /></div>

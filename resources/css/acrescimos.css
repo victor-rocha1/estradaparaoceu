@@ -5,3 +5,12 @@
 h1 .pendente{font-size:.6em}
 /* a fita do rodapé virou link, para funcionar sem JavaScript */
 .pe-marca p span:empty{display:none}
+/* livro sem estudo publicado: aparece na lista, mas não é link */
+.livro.espera{background:none;border-style:dashed;color:var(--secundario)}
+.livro.espera:hover{border-color:var(--linha-cartao);background:none}
+.livro.espera .meta{font:400 .875rem/1.3 var(--sans)}
+.em-breve{padding:clamp(24px,3vw,40px);border:1px dashed var(--linha-cartao);border-radius:var(--raio);color:var(--secundario);text-align:center}
+/* o último capítulo ocupa as colunas que sobram na grade, seja qual for o total */
+.caps li:last-child{grid-column:span var(--sobra4)}
+@media (max-width:1180px){.caps li:last-child{grid-column:span var(--sobra2)}}
+@media (max-width:620px){.caps li:last-child{grid-column:auto}}

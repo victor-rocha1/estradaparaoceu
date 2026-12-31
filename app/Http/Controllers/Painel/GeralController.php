@@ -2,13 +2,34 @@
 
 namespace App\Http\Controllers\Painel;
 
+use App\Enums\Categoria;
+use App\Enums\Estado;
 use App\Http\Controllers\Controller;
+use App\Models\Capitulo;
+use App\Models\Conteudo;
 use Illuminate\View\View;
 
 class GeralController extends Controller
 {
+    private const POR_GRUPO = 3;
+
     public function __invoke(): View
     {
-        return view('pages.painel.geral');
+        $pendentes = Capitulo::with('livro')->where('estado', '!=', Estado::Publicado)->latest('updated_at')->latest('id')->get()
+            ->groupBy(fn (Capitulo $c) => $c->livro->nome)
+            ->map(fn ($itens, $nome) => ['nome' => $nome, 'url' => route('painel.capitulos', $itens[0]->livro->slug), 'itens' => $itens])->values();
+
+        $conteudos = Conteudo::with('secao')->where('estado', '!=', Estado::Publicado)->orderBy('ordem')->orderBy('id')->get()->groupBy(fn (Conteudo $c) => $c->categoria->value);
+        foreach (Categoria::cases() as $categoria) {
+            if ($itens = $conteudos->get($categoria->value)) {
+                $pendentes->push(['nome' => $categoria->nome(), 'url' => route('painel.conteudos', $categoria), 'itens' => $itens]);
+            }
+        }
+
+        $noAr = Capitulo::publicados()->with('livro')->latest('publicado_em')->take(6)->get()
+            ->concat(Conteudo::publicados()->with('secao')->latest('publicado_em')->take(6)->get())
+            ->sortByDesc('publicado_em')->take(6);
+
+        return view('pages.painel.geral', ['pendentes' => $pendentes, 'porGrupo' => self::POR_GRUPO, 'noAr' => $noAr]);
     }
 }

@@ -34,4 +34,19 @@ class Capitulo extends Model
     {
         return route('biblia.capitulo', [$this->livro->slug, $this->numero]);
     }
+
+    public function nomeNoPainel(): string
+    {
+        return $this->nome();
+    }
+
+    public function detalheNoPainel(): string
+    {
+        return $this->titulo;
+    }
+
+    public function urlNoPainel(): string
+    {
+        return route('painel.capitulos.editar', [$this->livro->slug, $this->numero]);
+    }
 }

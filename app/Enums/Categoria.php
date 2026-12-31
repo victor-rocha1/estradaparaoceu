@@ -23,4 +23,16 @@ enum Categoria: string
             self::Reflexoes => 'Reflexões',
         };
     }
+
+    /** O texto do botão que cria um item. */
+    public function novo(): string
+    {
+        return match ($this) {
+            self::Santos => 'Novo santo',
+            self::Oracoes => 'Nova oração',
+            self::Missa => 'Novo momento',
+            self::Reflexoes => 'Nova reflexão',
+            default => 'Novo conteúdo',
+        };
+    }
 }
