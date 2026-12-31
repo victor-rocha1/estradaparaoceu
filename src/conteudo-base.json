@@ -1,0 +1,892 @@
+{
+ "jesus": {
+  "niceia": {
+   "tag": "Quem é Jesus",
+   "titulo": "Verdadeiro Deus",
+   "sub": "Concílio de Niceia, 325. CIC 465",
+   "cit": "“No princípio era o Verbo, e o Verbo era Deus.” (cf. Jo 1,1)",
+   "txt": [
+    "Ário ensinava que o Filho seria uma criatura do Pai. O Concílio de Niceia respondeu que Ele é “gerado, não criado, consubstancial ao Pai”.",
+    "É o que professamos no Credo a cada domingo: Deus de Deus, Luz da Luz, Deus verdadeiro de Deus verdadeiro."
+   ],
+   "vida": "Se Jesus é Deus, a sua palavra não é um conselho entre outros. É nela que a vida se decide."
+  },
+  "efeso": {
+   "tag": "Quem é Jesus",
+   "titulo": "Uma só Pessoa",
+   "sub": "Concílio de Éfeso, 431. CIC 466",
+   "cit": "“E o Verbo se fez carne e habitou entre nós.” (Jo 1,14)",
+   "txt": [
+    "Nestório separava em Cristo uma pessoa humana e outra divina. O Concílio de Éfeso confessou que há n’Ele uma única Pessoa, a do Filho de Deus.",
+    "Por isso Maria é chamada com verdade de Mãe de Deus: aquele que nasceu dela é o próprio Filho."
+   ],
+   "vida": "Quando Jesus chora, tem fome ou perdoa, é Deus quem chora, tem fome e perdoa."
+  },
+  "calcedonia": {
+   "tag": "Quem é Jesus",
+   "titulo": "Deus e homem",
+   "sub": "Concílio de Calcedônia, 451. CIC 467",
+   "cit": "“Em tudo semelhante a nós, exceto no pecado.” (cf. Hb 4,15)",
+   "txt": [
+    "O Concílio de Calcedônia ensinou que Cristo é perfeito em divindade e perfeito em humanidade, em duas naturezas sem confusão, sem mudança, sem divisão e sem separação.",
+    "Ele não é metade Deus e metade homem, nem uma mistura dos dois."
+   ],
+   "vida": "Nada do que é verdadeiramente humano é estranho a Ele. Podemos levar-lhe tudo na oração."
+  },
+  "vontades": {
+   "tag": "Quem é Jesus",
+   "titulo": "Um coração humano",
+   "sub": "III Concílio de Constantinopla, 681. CIC 475 e 478",
+   "cit": "“Não se faça a minha vontade, mas a tua.” (Lc 22,42)",
+   "txt": [
+    "Cristo possui duas vontades, a divina e a humana, que não se opõem. No Horto, a sua vontade humana se entrega livremente ao Pai.",
+    "O Sagrado Coração de Jesus é sinal desse amor divino e humano com que Ele ama cada um de nós."
+   ],
+   "vida": "Rezar é aprender com Jesus a dizer “seja feita a vossa vontade” sem deixar de ser filho."
+  },
+  "nascimento": {
+   "tag": "Lucas 2,1-20",
+   "titulo": "Nascimento",
+   "sub": "Primeira parada",
+   "cit": "“Hoje vos nasceu um Salvador, que é o Cristo Senhor.” (cf. Lc 2,11)",
+   "txt": [
+    "Em Belém, sem lugar na hospedaria, Maria dá à luz e deita o Menino em uma manjedoura. Os primeiros a receber a notícia são os pastores.",
+    "Belém significa “casa do pão”. Aquele que nasce onde os animais se alimentam será o Pão da vida."
+   ],
+   "vida": "Deus não esperou um palácio pronto. Ele entra também na nossa casa desarrumada."
+  },
+  "batismo": {
+   "tag": "Mateus 3,13-17",
+   "titulo": "Batismo",
+   "sub": "Segunda parada",
+   "cit": "“Este é o meu Filho amado.” (Mt 3,17)",
+   "txt": [
+    "Sem pecado, Jesus entra na fila dos pecadores e é batizado por João no Jordão. O céu se abre, o Espírito desce como pomba e o Pai fala.",
+    "É uma manifestação da Trindade. Ele santifica as águas que um dia seriam as do nosso Batismo."
+   ],
+   "vida": "No Batismo, o Pai disse o mesmo a cada um de nós: você é meu filho amado."
+  },
+  "bem-aventurancas": {
+   "tag": "Mateus 5,1-12",
+   "titulo": "Bem-aventuranças",
+   "sub": "Terceira parada",
+   "cit": "“Bem-aventurados os pobres em espírito.” (Mt 5,3)",
+   "txt": [
+    "No alto do monte, Jesus proclama felizes os pobres, os mansos, os que choram, os misericordiosos e os perseguidos pela justiça.",
+    "O Catecismo ensina que elas retratam o rosto de Jesus e descrevem a sua caridade (CIC, 1717)."
+   ],
+   "vida": "Escolha uma bem-aventurança por semana e procure um gesto concreto para vivê-la."
+  },
+  "transfiguracao": {
+   "tag": "Mateus 17,1-9",
+   "titulo": "Transfiguração",
+   "sub": "Quarta parada",
+   "cit": "“Senhor, é bom estarmos aqui.” (Mt 17,4)",
+   "txt": [
+    "Diante de Pedro, Tiago e João, o rosto de Jesus brilha como o sol. Moisés e Elias, a Lei e os Profetas, conversam com Ele.",
+    "O Senhor lhes mostra a glória para que não desanimem quando chegar a hora da cruz."
+   ],
+   "vida": "Os momentos de luz na oração são dados para sustentar a caminhada quando ela escurece."
+  },
+  "ultima-ceia": {
+   "tag": "Lucas 22,14-20",
+   "titulo": "Última Ceia",
+   "sub": "Quinta parada",
+   "cit": "“Isto é o meu corpo, que é dado por vós.” (Lc 22,19)",
+   "txt": [
+    "Na noite em que ia ser entregue, Jesus toma o pão e o cálice e institui a Eucaristia, antecipando o sacrifício da cruz.",
+    "Ao dizer “fazei isto em memória de mim”, confia aos apóstolos e aos seus sucessores este sacramento."
+   ],
+   "vida": "A cada Missa, estamos à mesma mesa. É ali que a estrada para o céu passa pela nossa semana."
+  },
+  "crucifixao": {
+   "tag": "João 19,16-30",
+   "titulo": "Crucifixão",
+   "sub": "Sexta parada",
+   "cit": "“Tudo está consumado.” (Jo 19,30)",
+   "txt": [
+    "Jesus carrega a cruz até o Calvário e nela entrega a vida. Perdoa os que o crucificam e nos dá Maria como Mãe.",
+    "Do seu lado aberto correm sangue e água, sinais nos quais a Tradição reconhece a Eucaristia e o Batismo."
+   ],
+   "vida": "Diante de uma cruz pesada, não estamos sozinhos. Ele já esteve ali, por amor."
+  },
+  "ressurreicao": {
+   "tag": "João 20,1-18",
+   "titulo": "Ressurreição",
+   "sub": "Sétima parada",
+   "cit": "“Vi o Senhor!” (Jo 20,18)",
+   "txt": [
+    "No primeiro dia da semana, Maria Madalena encontra o túmulo vazio. Só reconhece Jesus quando Ele a chama pelo nome.",
+    "A Ressurreição é a verdade culminante da nossa fé em Cristo (CIC, 638). Por isso os cristãos se reúnem no domingo."
+   ],
+   "vida": "A última palavra não é da morte. Quem ouve o seu nome da boca de Jesus sai para anunciar."
+  },
+  "pao": {
+   "tag": "João 6,35",
+   "titulo": "O pão da vida",
+   "sub": "“Eu sou”",
+   "cit": "“Quem vem a mim não terá mais fome.”",
+   "txt": [
+    "Depois de multiplicar os pães, Jesus convida a multidão a buscar o alimento que não perece.",
+    "Muitos acham dura a sua palavra e vão embora. Ele não a suaviza: “a minha carne é verdadeira comida”."
+   ],
+   "vida": "Que fome você tem levado para outros lugares, quando a mesa está posta no altar?"
+  },
+  "luz": {
+   "tag": "João 8,12",
+   "titulo": "A luz do mundo",
+   "sub": "“Eu sou”",
+   "cit": "“Quem me segue não andará nas trevas.”",
+   "txt": [
+    "Jesus fala no Templo, no contexto da festa das Tendas, quando grandes candelabros iluminavam Jerusalém.",
+    "Logo depois, no capítulo 9, Ele cura um cego de nascença. A palavra se torna gesto."
+   ],
+   "vida": "A luz nem sempre mostra a estrada inteira. Muitas vezes basta para o próximo passo."
+  },
+  "porta": {
+   "tag": "João 10,9",
+   "titulo": "A porta",
+   "sub": "“Eu sou”",
+   "cit": "“Quem entrar por mim será salvo.”",
+   "txt": [
+    "O pastor costumava guardar a entrada do redil à noite. Jesus se apresenta como a própria porta.",
+    "Por Ele as ovelhas entram e saem e encontram pastagem: segurança e liberdade juntas."
+   ],
+   "vida": "Entrar por Cristo é deixar do lado de fora o que não cabe no Reino."
+  },
+  "pastor": {
+   "tag": "João 10,11",
+   "titulo": "O bom pastor",
+   "sub": "“Eu sou”",
+   "cit": "“O bom pastor dá a vida pelas ovelhas.”",
+   "txt": [
+    "O mercenário foge quando vê o lobo. O bom pastor permanece, porque as ovelhas são suas.",
+    "É uma das imagens mais antigas da arte cristã, pintada já nas catacumbas de Roma."
+   ],
+   "vida": "Você não é um número no rebanho. Ele conhece a sua voz e chama pelo seu nome."
+  },
+  "vida": {
+   "tag": "João 11,25",
+   "titulo": "A ressurreição e a vida",
+   "sub": "“Eu sou”",
+   "cit": "“Quem crê em mim, ainda que morra, viverá.”",
+   "txt": [
+    "Marta chora a morte do irmão, Lázaro. Jesus chora também, e depois o chama para fora do túmulo.",
+    "Ele não diz apenas que dará a ressurreição. Ele diz que a ressurreição é Ele mesmo."
+   ],
+   "vida": "Como Marta, podemos levar a Jesus a nossa queixa e, na mesma frase, a nossa fé."
+  },
+  "videira": {
+   "tag": "João 15,5",
+   "titulo": "A videira",
+   "sub": "“Eu sou”",
+   "cit": "“Sem mim, nada podeis fazer.”",
+   "txt": [
+    "Na Última Ceia, Jesus compara os discípulos aos ramos. O ramo cortado seca, e o unido à videira dá fruto.",
+    "Até a poda tem sentido: o Pai limpa o ramo para que frutifique mais."
+   ],
+   "vida": "Antes de perguntar o que fazer por Deus, pergunte se você tem permanecido com Ele."
+  },
+  "filho": {
+   "tag": "Parábola",
+   "titulo": "O filho pródigo",
+   "sub": "Lucas 15,11-32",
+   "cit": "“Estava perdido e foi encontrado.”",
+   "txt": [
+    "O filho mais novo pede a herança, gasta tudo e volta com um discurso pronto. O pai corre ao seu encontro antes que ele termine de falar.",
+    "O mais velho fica do lado de fora da festa. O pai também sai para buscá-lo."
+   ],
+   "vida": "Às vezes somos o filho que se afastou, às vezes o que se ressentiu. Os dois são chamados a entrar."
+  },
+  "samaritano": {
+   "tag": "Parábola",
+   "titulo": "O bom samaritano",
+   "sub": "Lucas 10,25-37",
+   "cit": "“Vai, e faze tu o mesmo.”",
+   "txt": [
+    "Um homem ferido é ignorado por quem devia ajudá-lo e socorrido por um estrangeiro.",
+    "O doutor da Lei pergunta quem é o seu próximo. Jesus inverte a pergunta: de quem você se fez próximo?"
+   ],
+   "vida": "Hoje alguém estará à beira do seu caminho. A misericórdia começa ao parar."
+  },
+  "semeador": {
+   "tag": "Parábola",
+   "titulo": "O semeador",
+   "sub": "Mateus 13,1-23",
+   "cit": "“Quem tem ouvidos, ouça.”",
+   "txt": [
+    "A semente cai à beira do caminho, entre pedras, entre espinhos e em terra boa. O semeador lança em todas, sem calcular.",
+    "O próprio Jesus explica: a semente é a Palavra, e o terreno é o coração de quem a escuta."
+   ],
+   "vida": "O terreno pode mudar. Tirar uma pedra por dia já é preparar a colheita."
+  }
+ },
+ "maria": {
+  "maternidade": {
+   "tag": "Dogma",
+   "titulo": "Maternidade divina",
+   "sub": "Concílio de Éfeso, 431. CIC 495",
+   "cit": "“Donde me vem a honra de vir a mim a mãe do meu Senhor?” (Lc 1,43)",
+   "txt": [
+    "O Concílio de Éfeso confirmou o título de Theotokos, Mãe de Deus. Maria não deu origem à divindade de Jesus, mas gerou segundo a carne aquele que é, desde sempre, o Filho de Deus.",
+    "O dogma protege, antes de tudo, a verdade sobre Cristo: Ele é uma só Pessoa, verdadeiro Deus e verdadeiro homem."
+   ],
+   "vida": "Chamar Maria de Mãe de Deus é professar quem Jesus é."
+  },
+  "virgindade": {
+   "tag": "Dogma",
+   "titulo": "Virgindade perpétua",
+   "sub": "Sínodo de Latrão, 649. CIC 499-501",
+   "cit": "“Como se fará isso, se não conheço homem?” (cf. Lc 1,34)",
+   "txt": [
+    "A Igreja professa que Maria concebeu Jesus pelo poder do Espírito Santo e permaneceu sempre virgem.",
+    "Os “irmãos de Jesus” citados nos Evangelhos são entendidos pela Igreja como parentes próximos, conforme o uso da Escritura."
+   ],
+   "vida": "Sua virgindade é sinal de uma fé sem divisão e de uma entrega total à vontade de Deus."
+  },
+  "imaculada": {
+   "tag": "Dogma",
+   "titulo": "Imaculada Conceição",
+   "sub": "Bula Ineffabilis Deus, 1854. CIC 491",
+   "cit": "“Alegra-te, cheia de graça, o Senhor está contigo.” (Lc 1,28)",
+   "txt": [
+    "Desde o primeiro instante de sua concepção, por graça de Deus e em vista dos méritos de Jesus Cristo, Maria foi preservada do pecado original.",
+    "O dogma fala da concepção da própria Maria, no ventre de sua mãe, e não da concepção virginal de Jesus."
+   ],
+   "vida": "Maria também foi salva por Cristo, e de modo mais sublime. Nela vemos o que a graça pode fazer."
+  },
+  "assuncao": {
+   "tag": "Dogma",
+   "titulo": "Assunção ao céu",
+   "sub": "Munificentissimus Deus, 1950. CIC 966",
+   "cit": "“O Todo-poderoso fez em mim maravilhas.” (cf. Lc 1,49)",
+   "txt": [
+    "Terminado o curso da vida terrestre, Maria foi elevada em corpo e alma à glória celeste.",
+    "A Assunção é uma participação singular na Ressurreição de seu Filho e antecipa a ressurreição dos outros cristãos."
+   ],
+   "vida": "Onde ela já chegou, nós esperamos chegar. A estrada para o céu tem um destino real."
+  },
+  "aparecida": {
+   "tag": "12 de outubro",
+   "titulo": "Nossa Senhora Aparecida",
+   "sub": "Aparecida, Brasil",
+   "cit": "Padroeira do Brasil",
+   "txt": [
+    "Em 1717, os pescadores Domingos Garcia, Filipe Pedroso e João Alves lançavam as redes sem sucesso no rio Paraíba do Sul. Recolheram primeiro o corpo e depois a cabeça de uma pequena imagem de Maria. Em seguida, a pesca foi abundante.",
+    "A devoção cresceu nas casas simples até se tornar nacional. Em 1930, Pio XI a declarou Padroeira do Brasil."
+   ],
+   "vida": "Deus se deixa encontrar no trabalho cansado de cada dia, quando ainda lançamos a rede."
+  },
+  "guadalupe": {
+   "tag": "12 de dezembro",
+   "titulo": "Nossa Senhora de Guadalupe",
+   "sub": "Cidade do México",
+   "cit": "“Não estou eu aqui, que sou tua Mãe?”",
+   "txt": [
+    "Em dezembro de 1531, Maria apareceu a São Juan Diego no monte Tepeyac e pediu a construção de uma igreja.",
+    "Como sinal ao bispo, Juan Diego levou rosas em seu manto. Ao abri-lo, a imagem da Virgem estava impressa no tecido, venerado até hoje."
+   ],
+   "vida": "Ela falou a língua dos pequenos. O Evangelho chega a cada povo com rosto de mãe."
+  },
+  "fatima": {
+   "tag": "13 de maio",
+   "titulo": "Nossa Senhora de Fátima",
+   "sub": "Fátima, Portugal",
+   "cit": "“Por fim, o meu Imaculado Coração triunfará.”",
+   "txt": [
+    "De maio a outubro de 1917, Maria apareceu a Lúcia, Francisco e Jacinta na Cova da Iria.",
+    "Pediu a oração diária do terço pela paz, a penitência e a conversão dos pecadores. Francisco e Jacinta foram canonizados em 2017."
+   ],
+   "vida": "Diante das guerras do mundo, ela pediu o que qualquer criança pode fazer: rezar."
+  },
+  "lourdes": {
+   "tag": "11 de fevereiro",
+   "titulo": "Nossa Senhora de Lourdes",
+   "sub": "Lourdes, França",
+   "cit": "“Eu sou a Imaculada Conceição.”",
+   "txt": [
+    "Em 1858, Maria apareceu dezoito vezes a Santa Bernadette Soubirous na gruta de Massabielle, quatro anos após a definição do dogma da Imaculada Conceição.",
+    "Lourdes tornou-se lugar de peregrinação para os enfermos. Em 11 de fevereiro a Igreja celebra o Dia Mundial do Enfermo."
+   ],
+   "vida": "Nem todos voltam de Lourdes curados no corpo, mas ninguém sofre sozinho diante de Deus."
+  },
+  "gracas": {
+   "tag": "27 de novembro",
+   "titulo": "Nossa Senhora das Graças",
+   "sub": "Paris, França",
+   "cit": "“Ó Maria concebida sem pecado, rogai por nós que recorremos a vós.”",
+   "txt": [
+    "Em 1830, na capela da rue du Bac, Maria apareceu a Santa Catarina Labouré, então noviça das Filhas da Caridade.",
+    "Pediu que fosse cunhada uma medalha com essa oração. Ela se espalhou tão depressa que o povo passou a chamá-la de Medalha Milagrosa."
+   ],
+   "vida": "A medalha não é amuleto. É um lembrete de confiança em quem intercede por nós."
+  },
+  "carmo": {
+   "tag": "16 de julho",
+   "titulo": "Nossa Senhora do Carmo",
+   "sub": "Monte Carmelo, Terra Santa",
+   "cit": "Mãe e formosura do Carmelo",
+   "txt": [
+    "No Monte Carmelo, lugar do profeta Elias, eremitas se reuniram em torno de uma capela dedicada a Maria. Dali nasceu a Ordem do Carmo.",
+    "Segundo a tradição carmelita, São Simão Stock recebeu dela o escapulário em 1251."
+   ],
+   "vida": "Usar o escapulário é vestir um compromisso: viver como Maria, em oração e fidelidade a Cristo."
+  },
+  "anunciacao": {
+   "tag": "Lucas 1,26-38",
+   "titulo": "Anunciação",
+   "sub": "Maria na Escritura",
+   "cit": "“Faça-se em mim segundo a tua palavra.”",
+   "txt": [
+    "O anjo Gabriel anuncia a Maria que ela será a mãe do Filho do Altíssimo. Ela pergunta, escuta e responde com fé.",
+    "Os Padres da Igreja viram nela a nova Eva: a obediência de Maria desata o nó da desobediência."
+   ],
+   "vida": "A fé não proíbe perguntas. Ela pede que, depois delas, saibamos confiar."
+  },
+  "visitacao": {
+   "tag": "Lucas 1,39-56",
+   "titulo": "Visitação",
+   "sub": "Maria na Escritura",
+   "cit": "“A minha alma engrandece o Senhor.”",
+   "txt": [
+    "Maria parte às pressas para servir Isabel, que espera João Batista. Ao ouvir a saudação, o menino salta de alegria no ventre.",
+    "Ela responde com o Magnificat, o cântico que a Igreja reza todos os dias nas Vésperas."
+   ],
+   "vida": "Quem recebe Jesus não fica parado: leva-o a alguém."
+  },
+  "natal-do-senhor": {
+   "tag": "Lucas 2,1-20",
+   "titulo": "Natal do Senhor",
+   "sub": "Maria na Escritura",
+   "cit": "“Maria guardava todas estas coisas no coração.”",
+   "txt": [
+    "Na pobreza de Belém, Maria envolve o Menino em faixas e o deita na manjedoura.",
+    "Os pastores contam o que ouviram dos anjos. Ela escuta e medita em silêncio."
+   ],
+   "vida": "Guardar no coração é o começo da oração: voltar ao que Deus fez e agradecer."
+  },
+  "apresentacao": {
+   "tag": "Lucas 2,22-38",
+   "titulo": "Apresentação",
+   "sub": "Maria na Escritura",
+   "cit": "“Uma espada traspassará a tua alma.”",
+   "txt": [
+    "Maria e José levam Jesus ao Templo com a oferta dos pobres, um par de aves.",
+    "Simeão reconhece no Menino a luz das nações e anuncia a Maria que ela participará do seu sofrimento."
+   ],
+   "vida": "Oferecer a Deus o que mais amamos é confiar que está em boas mãos."
+  },
+  "bodas-de-cana": {
+   "tag": "João 2,1-12",
+   "titulo": "Bodas de Caná",
+   "sub": "Maria na Escritura",
+   "cit": "“Fazei tudo o que ele vos disser.”",
+   "txt": [
+    "Maria percebe que falta vinho e apresenta a necessidade ao Filho, sem impor a solução.",
+    "A água transformada em vinho é o primeiro sinal de Jesus, e os discípulos creem n’Ele."
+   ],
+   "vida": "Podemos confiar a ela o que falta em nossa casa. A resposta dela será sempre a mesma: escute Jesus."
+  },
+  "junto-a-cruz": {
+   "tag": "João 19,25-27",
+   "titulo": "Junto à cruz",
+   "sub": "Maria na Escritura",
+   "cit": "“Eis aí a tua mãe.”",
+   "txt": [
+    "Quando quase todos fogem, Maria permanece de pé junto à cruz.",
+    "Jesus a entrega ao discípulo amado, e nele a Igreja reconhece todos os fiéis. “E desde aquela hora o discípulo a recebeu em sua casa.”"
+   ],
+   "vida": "Nem sempre podemos tirar a cruz de alguém. Podemos permanecer ao lado."
+  },
+  "no-cenaculo": {
+   "tag": "Atos 1,14",
+   "titulo": "No Cenáculo",
+   "sub": "Maria na Escritura",
+   "cit": "“Perseveravam unânimes na oração, com Maria, a mãe de Jesus.” (cf. At 1,14)",
+   "txt": [
+    "Depois da Ascensão, os apóstolos esperam em Jerusalém o Espírito prometido. Maria reza com eles.",
+    "Aquela que gerou Jesus pelo Espírito Santo acompanha agora o nascimento da Igreja."
+   ],
+   "vida": "Rezar em comunidade, sem pressa, é preparar a casa para o Espírito Santo."
+  }
+ },
+ "santos": {
+  "carlo": {
+   "tag": "12 de outubro",
+   "titulo": "São Carlo Acutis",
+   "sub": "1991–2006. Eucaristia, Jovens",
+   "cit": "“A Eucaristia é a minha estrada para o céu.”",
+   "txt": [
+    "Carlo Acutis nasceu em Londres e cresceu em Milão. Desde criança demonstrou um amor extraordinário por Jesus presente no Santíssimo Sacramento, participando da Santa Missa diariamente e rezando o Terço todos os dias.",
+    "Apaixonado por informática, usou seu conhecimento para catalogar milagres eucarísticos de todo o mundo, evangelizando pela internet com simplicidade e alegria."
+   ],
+   "vida": "A santidade não é algo distante ou de outra época. É possível ser jovem, viver no mundo digital e manter o coração voltado para o Céu por meio da Eucaristia."
+  },
+  "teresinha": {
+   "tag": "1º de outubro",
+   "titulo": "Santa Teresinha do Menino Jesus",
+   "sub": "1873–1897. Doutores da Igreja, Jovens",
+   "cit": "“No coração da Igreja, minha Mãe, eu serei o amor.”",
+   "txt": [
+    "Teresinha entrou no Carmelo de Lisieux aos quinze anos com o desejo ardente de amar a Jesus e salvar almas. Descobriu ali a “Pequena Via”: oferecer as coisas mais simples e ocultas do cotidiano com imenso amor.",
+    "Sua autobiografia, “História de uma Alma”, tocou milhões de fiéis. São João Paulo II a proclamou Doutora da Igreja em 1997."
+   ],
+   "vida": "Não precisamos esperar gestos grandiosos para amar a Deus. Cada pequeno sacrifício feito com fé transforma a rotina em caminho de santidade."
+  },
+  "agostinho": {
+   "tag": "28 de agosto",
+   "titulo": "Santo Agostinho",
+   "sub": "354–430. Doutores da Igreja",
+   "cit": "“Fizeste-nos para Ti, e inquieto está o nosso coração enquanto não repousa em Ti.”",
+   "txt": [
+    "Antes de se converter, Agostinho buscou satisfação em filosofias, honras e prazeres, sempre acompanhado pelas lágrimas e orações de sua mãe, Santa Mônica.",
+    "Após um encontro profundo com a Palavra de Deus, rendeu-se à graça de Cristo. Foi bispo de Hipona e escreveu obras como “Confissões”."
+   ],
+   "vida": "Nenhum passado é grande demais para a misericórdia de Deus, e nenhum coração está perdido enquanto continua buscando a Verdade."
+  },
+  "tomas": {
+   "tag": "28 de janeiro",
+   "titulo": "São Tomás de Aquino",
+   "sub": "1225–1274. Doutores da Igreja, Eucaristia",
+   "cit": "“Adoro-te com devoção, Divindade escondida.”",
+   "txt": [
+    "Frade dominicano, Tomás uniu fé e razão na “Suma Teológica”, uma das obras mais importantes do pensamento cristão.",
+    "A tradição lhe atribui os hinos da festa de Corpus Christi, entre eles o que cantamos na bênção do Santíssimo, o “Tantum ergo”."
+   ],
+   "vida": "O maior dos teólogos também se ajoelhava diante do sacrário. Estudar a fé e adorar a Deus são partes do mesmo amor."
+  },
+  "tarcisio": {
+   "tag": "15 de agosto",
+   "titulo": "São Tarcísio",
+   "sub": "Século III. Mártires, Eucaristia, Jovens",
+   "cit": "Preferiu entregar a própria vida a entregar o Corpo do Senhor.",
+   "txt": [
+    "Segundo a tradição, Tarcísio era um jovem da comunidade de Roma, no tempo das perseguições. Foi atacado enquanto levava a Eucaristia e morreu para protegê-la.",
+    "O papa São Dâmaso lhe dedicou um epitáfio que o compara a Santo Estêvão. É o padroeiro dos acólitos e coroinhas."
+   ],
+   "vida": "Ele nos pergunta com que cuidado nos aproximamos da comunhão. O que ele defendeu com a vida, nós recebemos a cada Missa."
+  },
+  "ines": {
+   "tag": "21 de janeiro",
+   "titulo": "Santa Inês",
+   "sub": "Início do século IV. Mártires, Jovens",
+   "cit": "“Ainda não apta para o suplício, já madura para a vitória.” (Santo Ambrósio)",
+   "txt": [
+    "Inês era ainda menina quando foi martirizada em Roma, por volta dos doze ou treze anos, por não renunciar a Cristo.",
+    "Seu nome lembra o cordeiro, “agnus” em latim, com o qual costuma ser representada. É citada na Oração Eucarística I."
+   ],
+   "vida": "A coragem da fé não depende da idade. Quem pertence a Cristo encontra n’Ele uma força que não vem de si."
+  },
+  "inacio": {
+   "tag": "17 de outubro",
+   "titulo": "Santo Inácio de Antioquia",
+   "sub": "Morto por volta de 107. Mártires, Eucaristia",
+   "cit": "“Sou trigo de Deus.”",
+   "txt": [
+    "Bispo de Antioquia, Inácio foi levado preso a Roma para ser morto pelas feras. No caminho, escreveu sete cartas às comunidades cristãs.",
+    "Nelas chama a Eucaristia de “remédio de imortalidade” e pede que os fiéis permaneçam unidos ao seu bispo."
+   ],
+   "vida": "Ele viu a própria morte como oferta unida à de Cristo. Ensina-nos a fazer da vida inteira uma Eucaristia."
+  },
+  "francisco": {
+   "tag": "4 de outubro",
+   "titulo": "São Francisco de Assis",
+   "sub": "1181/82–1226. Fundadores",
+   "cit": "“Louvado sejas, meu Senhor, com todas as tuas criaturas.”",
+   "txt": [
+    "Filho de um rico comerciante de Assis, Francisco renunciou a todos os bens ao ouvir o chamado de Cristo diante do crucifixo de São Damião.",
+    "Viveu o Evangelho com radicalidade, alegria e amor aos pobres e a toda a criação, e recebeu os estigmas da Paixão de Cristo."
+   ],
+   "vida": "Convida-nos ao desapego das coisas passageiras e a encontrar a alegria na simplicidade e no serviço aos mais necessitados."
+  },
+  "rafael": {
+   "tag": "29 de setembro",
+   "titulo": "São Rafael Arcanjo",
+   "sub": "Livro de Tobias. Arcanjos",
+   "cit": "“Boa é a oração com o jejum, a esmola e a justiça.” (cf. Tb 12,8)",
+   "txt": [
+    "Enviado por Deus em resposta às orações de Tobit e Sara, Rafael acompanha o jovem Tobias com o nome de Azarias, protegendo-o na viagem e conduzindo-o à cura do pai e ao matrimônio santo.",
+    "Ao final da missão, revela quem é e ensina à família o valor da oração perseverante, da caridade e da gratidão."
+   ],
+   "vida": "Ensina-nos a confiar na Providência: mesmo quando não percebemos, Deus envia o Seu auxílio para caminhar conosco."
+  }
+ },
+ "reflexoes": {
+  "tobias": {
+   "tag": "Sagrada Escritura",
+   "titulo": "A Providência silenciosa no Livro de Tobias",
+   "txt": [
+    "Ao longo do Livro de Tobias, vemos duas famílias passando por dores profundas: a cegueira de Tobit e a humilhação de Sara. Ambas clamam ao Senhor, e a resposta divina já estava a caminho.",
+    "Muitas vezes desejamos que Deus mude nossa situação imediatamente. Mas a Escritura nos educa a confiar no tempo da graça: Deus une as histórias, cura as feridas e transforma a prova em testemunho de louvor."
+   ]
+  },
+  "eucaristia": {
+   "tag": "Catecismo",
+   "titulo": "Por que a Eucaristia é fonte e ápice da vida cristã?",
+   "txt": [
+    "O Catecismo da Igreja Católica (CIC, 1324) ensina que a Eucaristia é “fonte e ápice de toda a vida cristã”. Todos os outros sacramentos, assim como os ministérios e obras de apostolado, estão unidos a ela.",
+    "Quando compreendemos quem está presente no altar, a Missa deixa de ser obrigação dominical e se torna o encontro mais aguardado da semana, nossa verdadeira estrada para o céu."
+   ]
+  },
+  "silencio": {
+   "tag": "Oração",
+   "titulo": "O silêncio como porta de entrada para Deus",
+   "txt": [
+    "O profeta Elias não encontrou Deus no vendaval nem no terremoto, mas na brisa suave. O ruído constante do mundo abafa a voz da consciência e nos impede de perceber os convites sutis da graça.",
+    "Comece pequeno: desligue o celular antes de dormir, abra um trecho do Evangelho e fique alguns instantes em silêncio diante do Senhor."
+   ]
+  },
+  "fidelidades": {
+   "tag": "Dia a Dia",
+   "titulo": "Pequenas fidelidades no ordinário",
+   "txt": [
+    "Inspirados por Santa Teresinha, podemos transformar qualquer tarefa cotidiana em oração. Arrumar a casa, responder com mansidão a quem está irritado e cumprir nossos deveres com excelência são ofertas reais ao Senhor.",
+    "Deus não nos cobra grandes palcos; Ele deseja um coração fiel nas pequenas escolhas de hoje."
+   ]
+  }
+ },
+ "liturgia": {
+  "verde": {
+   "tag": "Cores litúrgicas",
+   "titulo": "Verde",
+   "sub": "Tempo Comum",
+   "txt": [
+    "Usado durante o Tempo Comum, o verde simboliza a esperança, a vida que brota e o amadurecimento constante da nossa caminhada com Cristo.",
+    "Não é um tempo “menor” ou monótono: é justamente no ordinário da vida que aprofundamos os ensinamentos do Evangelho."
+   ]
+  },
+  "roxo": {
+   "tag": "Cores litúrgicas",
+   "titulo": "Roxo",
+   "sub": "Advento e Quaresma",
+   "txt": [
+    "O roxo convida a Igreja à sobriedade, à revisão de vida e ao arrependimento sincero. Aparece no Advento, espera do Natal, e na Quaresma, preparação para a Páscoa.",
+    "Mais do que tristeza, é a cor da purificação que nos torna prontos para a alegria verdadeira."
+   ]
+  },
+  "vermelho": {
+   "tag": "Cores litúrgicas",
+   "titulo": "Vermelho",
+   "sub": "Pentecostes, Domingo de Ramos, Sexta-feira Santa e mártires",
+   "txt": [
+    "O vermelho evoca o fogo do Espírito Santo que transforma os apóstolos e o sangue derramado por Cristo e pelos mártires em testemunho do amor supremo.",
+    "Lembra-nos que amar a Cristo até o fim exige coragem e entrega generosa."
+   ]
+  },
+  "branco": {
+   "tag": "Cores litúrgicas",
+   "titulo": "Branco",
+   "sub": "Natal, Páscoa, festas do Senhor, de Maria e dos santos não mártires",
+   "txt": [
+    "O branco é a cor da luz e da alegria. Lembra as vestes de Cristo na Transfiguração e a veste branca que recebemos no Batismo.",
+    "Nas grandes solenidades pode ser substituído pelo dourado, que ressalta a festa."
+   ]
+  },
+  "jhs": {
+   "tag": "Símbolos",
+   "titulo": "O monograma JHS",
+   "sub": "Também escrito IHS",
+   "txt": [
+    "Originado das primeiras letras do nome de Jesus em grego (ΙΗΣΟΥΣ), o monograma foi amplamente difundido por São Bernardino de Sena e tornou-se também emblema da Eucaristia.",
+    "Na identidade do @estradaparao.ceu, ele brilha no centro da cruz e da hóstia como sinal de que Cristo é o centro de tudo."
+   ]
+  },
+  "cirio": {
+   "tag": "Símbolos",
+   "titulo": "O Círio Pascal",
+   "sub": "Aceso na Vigília Pascal",
+   "txt": [
+    "Na noite da Páscoa, o círio é aceso no fogo novo e entra na igreja às escuras enquanto se proclama: “Eis a luz de Cristo”. Nele estão gravados a cruz, o ano, o Alfa e o Ômega.",
+    "Permanece junto ao ambão durante o Tempo Pascal e volta a ser aceso nos batizados e nas exéquias."
+   ]
+  },
+  "incenso": {
+   "tag": "Ritos",
+   "titulo": "Por que usamos incenso?",
+   "sub": "“Suba a minha oração como incenso.” (cf. Sl 141,2)",
+   "txt": [
+    "A fumaça que sobe é figura da oração dos fiéis que se eleva a Deus, como descreve também o Apocalipse (Ap 8,3-4).",
+    "Na Missa podem ser incensados o altar, o Evangeliário, as oferendas, o sacerdote e o povo. É um gesto de reverência ao que pertence a Deus."
+   ]
+  },
+  "ostensorio": {
+   "tag": "Tradições",
+   "titulo": "O ostensório e a adoração",
+   "sub": "Do latim “ostendere”, mostrar",
+   "txt": [
+    "O ostensório em forma de sol com raios dourados proclama que Jesus é o Sol da Justiça que ilumina as trevas do mundo.",
+    "A Adoração Eucarística é um dos momentos mais fecundos de silêncio na Igreja: simplesmente estar diante daquele que nos ama."
+   ]
+  },
+  "agua": {
+   "tag": "Tradições",
+   "titulo": "Por que nos benzemos com água benta?",
+   "sub": "Ao entrar na igreja",
+   "txt": [
+    "Tocar a água benta e fazer o Sinal da Cruz une dois grandes mistérios: a graça batismal que nos tornou filhos de Deus e a redenção conquistada na Cruz.",
+    "É um lembrete físico de que entramos em um espaço sagrado e deixamos as distrações do lado de fora."
+   ]
+  }
+ },
+ "oracoes": {
+  "sinal": {
+   "titulo": "Sinal da Cruz",
+   "sub": "Ao começar e terminar o dia, a oração e as refeições",
+   "txt": [
+    "Em nome do Pai, e do Filho, e do Espírito Santo. Amém."
+   ],
+   "vida": "Traçamos sobre o corpo a cruz de Cristo e professamos a Trindade. É a mais breve profissão de fé, e lembra o nosso Batismo."
+  },
+  "painosso": {
+   "titulo": "Pai-Nosso",
+   "sub": "A oração que o próprio Senhor ensinou",
+   "txt": [
+    "Pai nosso, que estais nos céus, santificado seja o vosso nome; venha a nós o vosso reino; seja feita a vossa vontade, assim na terra como no céu.",
+    "O pão nosso de cada dia nos dai hoje; perdoai-nos as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido; e não nos deixeis cair em tentação, mas livrai-nos do mal. Amém."
+   ],
+   "vida": "Está em Mateus 6,9-13 e Lucas 11,2-4. São sete pedidos: os três primeiros se voltam para Deus, e os quatro últimos apresentam as nossas necessidades (CIC, 2803)."
+  },
+  "avemaria": {
+   "titulo": "Ave-Maria",
+   "sub": "No Terço e em qualquer momento do dia",
+   "txt": [
+    "Ave Maria, cheia de graça, o Senhor é convosco; bendita sois vós entre as mulheres, e bendito é o fruto do vosso ventre, Jesus.",
+    "Santa Maria, Mãe de Deus, rogai por nós, pecadores, agora e na hora da nossa morte. Amém."
+   ],
+   "vida": "A primeira parte une a saudação do anjo Gabriel (Lc 1,28) à de Isabel (Lc 1,42). A segunda é a súplica da Igreja pela sua intercessão."
+  },
+  "gloria": {
+   "titulo": "Glória ao Pai",
+   "sub": "Ao final dos salmos e de cada dezena do Terço",
+   "txt": [
+    "Glória ao Pai, e ao Filho, e ao Espírito Santo. Como era no princípio, agora e sempre. Amém."
+   ],
+   "vida": "É um louvor gratuito, sem nenhum pedido. Rezamos simplesmente porque Deus é Deus."
+  },
+  "credo": {
+   "titulo": "Credo",
+   "sub": "No início do Terço e na renovação da fé",
+   "txt": [
+    "Creio em Deus Pai todo-poderoso, criador do céu e da terra; e em Jesus Cristo, seu único Filho, nosso Senhor; que foi concebido pelo poder do Espírito Santo; nasceu da Virgem Maria; padeceu sob Pôncio Pilatos, foi crucificado, morto e sepultado; desceu à mansão dos mortos; ressuscitou ao terceiro dia; subiu aos céus, está sentado à direita de Deus Pai todo-poderoso, donde há de vir a julgar os vivos e os mortos.",
+    "Creio no Espírito Santo, na santa Igreja Católica, na comunhão dos santos, na remissão dos pecados, na ressurreição da carne, na vida eterna. Amém."
+   ],
+   "vida": "Este é o Símbolo dos Apóstolos, antigo símbolo batismal da Igreja de Roma. Resume a fé recebida dos apóstolos."
+  },
+  "contricao": {
+   "titulo": "Ato de Contrição",
+   "sub": "Na Confissão e no exame de consciência",
+   "txt": [
+    "Meu Deus, eu me arrependo, de todo o coração, de vos ter ofendido, porque sois tão bom e amável. Prometo, com a vossa graça, esforçar-me para ser bom. Meu Jesus, misericórdia!"
+   ],
+   "vida": "A contrição é a dor da alma pelo pecado, com o propósito de não tornar a pecar (CIC, 1451). Esta é uma das fórmulas mais usadas no Brasil."
+  },
+  "salve": {
+   "titulo": "Salve-Rainha",
+   "sub": "Ao final do Terço",
+   "txt": [
+    "Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos, os degredados filhos de Eva. A vós suspiramos, gemendo e chorando neste vale de lágrimas.",
+    "Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei, e depois deste desterro mostrai-nos Jesus, bendito fruto do vosso ventre, ó clemente, ó piedosa, ó doce sempre Virgem Maria.",
+    "Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo. Amém."
+   ],
+   "vida": "Antífona medieval, cantada há séculos ao fim do dia. O pedido central é um só: “mostrai-nos Jesus”."
+  },
+  "angelus": {
+   "titulo": "Angelus",
+   "sub": "Às 6h, ao meio-dia e às 18h",
+   "txt": [
+    "O anjo do Senhor anunciou a Maria. E ela concebeu do Espírito Santo. Ave Maria…",
+    "Eis aqui a serva do Senhor. Faça-se em mim segundo a vossa palavra. Ave Maria…",
+    "E o Verbo se fez carne. E habitou entre nós. Ave Maria…",
+    "Rogai por nós, Santa Mãe de Deus, para que sejamos dignos das promessas de Cristo.",
+    "Infundi, Senhor, em nossos corações a vossa graça, para que, conhecendo pela anunciação do anjo a encarnação de vosso Filho, cheguemos, por sua paixão e cruz, à glória da ressurreição. Por Cristo, nosso Senhor. Amém."
+   ],
+   "vida": "Três pausas no dia para recordar que Deus se fez homem. As respostas estão em negrito. No Tempo Pascal, reza-se no lugar dele o Regina Caeli."
+  },
+  "lembrai": {
+   "titulo": "Lembrai-vos",
+   "sub": "Nas horas de aflição",
+   "txt": [
+    "Lembrai-vos, ó piíssima Virgem Maria, que nunca se ouviu dizer que algum daqueles que têm recorrido à vossa proteção, implorado a vossa assistência e reclamado o vosso socorro fosse por vós desamparado.",
+    "Animado eu, pois, com igual confiança, a vós, Virgem entre todas singular, como a Mãe recorro, de vós me valho e, gemendo sob o peso dos meus pecados, me prostro a vossos pés. Não desprezeis as minhas súplicas, ó Mãe do Filho de Deus humanado, mas dignai-vos de as ouvir propícia e de me alcançar o que vos rogo. Amém."
+   ],
+   "vida": "Conhecida como Memorare e tradicionalmente ligada a São Bernardo de Claraval."
+  },
+  "anjo": {
+   "titulo": "Santo Anjo",
+   "sub": "Ao acordar e antes de dormir",
+   "txt": [
+    "Santo Anjo do Senhor, meu zeloso guardador, se a ti me confiou a piedade divina, sempre me rege, me guarda, me governa e me ilumina. Amém."
+   ],
+   "vida": "Desde o início até a morte, a vida humana é cercada pela proteção dos anjos (CIC, 336)."
+  },
+  "espirito": {
+   "titulo": "Vinde, Espírito Santo",
+   "sub": "Antes de estudar, trabalhar ou decidir",
+   "txt": [
+    "Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor. Enviai o vosso Espírito e tudo será criado, e renovareis a face da terra.",
+    "Ó Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, fazei que apreciemos retamente todas as coisas segundo o mesmo Espírito e gozemos sempre da sua consolação. Por Cristo, Senhor nosso. Amém."
+   ],
+   "vida": "Uma boa oração para abrir o estudo da Bíblia: o mesmo Espírito que inspirou o texto ajuda a compreendê-lo."
+  },
+  "miguel": {
+   "titulo": "São Miguel Arcanjo",
+   "sub": "Nas tentações e no combate espiritual",
+   "txt": [
+    "São Miguel Arcanjo, defendei-nos no combate, sede o nosso refúgio contra as maldades e ciladas do demônio. Ordene-lhe Deus, instantemente o pedimos, e vós, príncipe da milícia celeste, pela virtude divina, precipitai no inferno a satanás e a todos os espíritos malignos que andam pelo mundo para perder as almas. Amém."
+   ],
+   "vida": "Oração associada ao papa Leão XIII. O nome Miguel significa “Quem como Deus?”."
+  },
+  "alma": {
+   "titulo": "Alma de Cristo",
+   "sub": "Depois da comunhão",
+   "txt": [
+    "Alma de Cristo, santificai-me. Corpo de Cristo, salvai-me. Sangue de Cristo, inebriai-me. Água do lado de Cristo, lavai-me. Paixão de Cristo, confortai-me.",
+    "Ó bom Jesus, ouvi-me. Dentro de vossas chagas, escondei-me. Não permitais que me separe de vós. Do espírito maligno, defendei-me. Na hora da minha morte, chamai-me e mandai-me ir para vós, para que com os vossos santos vos louve por todos os séculos dos séculos. Amém."
+   ],
+   "vida": "Oração do século XIV, muito querida por Santo Inácio de Loyola. Ajuda a fazer silêncio depois de receber a Eucaristia."
+  },
+  "mesa": {
+   "titulo": "Bênção da mesa",
+   "sub": "Antes das refeições",
+   "txt": [
+    "Abençoai-nos, Senhor, a nós e a estes alimentos que recebemos de vossa bondade. Por Cristo, nosso Senhor. Amém."
+   ],
+   "vida": "Agradecer antes de comer educa o coração para reconhecer que tudo é dom. É também a forma mais simples de rezar em família."
+  },
+  "jesus": {
+   "titulo": "Oração de Jesus",
+   "sub": "No trânsito, na espera, ao respirar",
+   "txt": [
+    "Senhor Jesus Cristo, Filho de Deus, tende piedade de mim, pecador."
+   ],
+   "vida": "Vem da tradição dos monges do Oriente e une o cego de Jericó ao publicano do Evangelho (CIC, 2616). Repita devagar, no ritmo da respiração."
+  }
+ },
+ "tobias14": [
+  "Depois de cantar o louvor a Deus pela cura da sua cegueira e pela alegria do casamento de seu filho, Tobit vive ainda muitos anos em profunda paz e felicidade, vendo crescerem seus netos. Ao sentir que o momento da sua partida deste mundo está chegando, ele chama novamente seu filho Tobias e os netos para uma última conversa.",
+  "Tobit termina o seu cântico de louvor e passa o resto de seus dias em paz, morrendo aos cento e doze anos de idade em Nínive e recebendo um sepultamento honroso. Antes de morrer, já muito idoso, ele chama seu filho Tobias e os sete filhos deste para dar suas últimas recomendações. Tobit ordena que, assim que sepultarem a ele e à sua mãe Ana, a família abandone a cidade de Nínive e vá para a Média, pois ele tem absoluta certeza de que se cumprirão as palavras dos profetas sobre a destruição daquela cidade pagã e corrupta, bem como a futura reconstrução do Templo de Jerusalém. Por fim, ele exorta os filhos e netos a servirem a Deus com sinceridade, a praticarem o bem e a esmola, a ensinarem seus filhos a fazerem o mesmo e a sempre louvarem ao Senhor de todo o coração e com todas as suas forças.",
+  "Ao recordar as profecias sobre a queda de Nínive, anunciadas por profetas como Naum e Jonas, e a restauração de Jerusalém, Tobit demonstra uma fé madura que enxerga a história com os olhos de Deus. Ele sabe que os impérios humanos e as cidades construídas sobre a injustiça e a violência são passageiros, enquanto a Palavra de Deus permanece eterna. A sua preocupação em mandar a família sair de Nínive não nasce do medo, mas da prudência espiritual de quem quer proteger os seus descendentes da corrupção moral e da ruína iminente.",
+  "A Igreja Católica ensina no Catecismo que os pais são os primeiros e principais educadores da fé de seus filhos, tendo a missão sagrada de transmitir-lhes pelo exemplo e pela palavra o amor a Deus e ao próximo (CIC, 2221; CIC, 2223). Tobit cumpre essa missão até o último suspiro, transformando sua despedida em uma catequese viva sobre a caridade e a fidelidade.",
+  "Para a nossa vida cristã hoje, essa passagem nos convida a refletir sobre a herança espiritual que estamos construindo dentro da nossa casa. Muitas pessoas gastam toda a vida preocupadas apenas em deixar herança para os filhos, mas esquecem de transmitir a fé, a honestidade e o coração generoso para com os necessitados. O exemplo de Tobit nos lembra que o verdadeiro legado de uma vida bem vivida é formar uma família que ame a Deus, que pratique a misericórdia no dia a dia e que saiba discernir o que é passageiro neste mundo daquilo que tem valor para a eternidade.",
+  "Após a morte de Tobit, Tobias e Sara lhe dão um enterro digno. Algum tempo depois, quando sua mãe Ana também falece, Tobias a sepulta ao lado do marido. Cumprindo fielmente a ordem recebida do pai, Tobias parte com sua esposa Sara e seus filhos para Ecbátana, na Média, indo morar com seus sogros, Raguel e Edna. Lá, Tobias cuida com imenso carinho e respeito de seus sogros na velhice deles, dando-lhes também um sepultamento honroso quando falecem e herdando seus bens. Tobias vive em paz e felicidade até os cento e dezessete anos de idade, e antes de morrer ainda tem a alegria de ouvir a notícia da destruição de Nínive, comprovando a verdade das palavras proféticas de seu pai e bendizendo a Deus pelo seu povo.",
+  "O desfecho do livro fecha com chave de ouro a trajetória exemplar de Tobias. Ele honrou seu pai e sua mãe até o fim e estendeu esse mesmo cuidado filial aos pais de sua esposa, Raguel e Edna. Na tradição bíblica e na doutrina da Igreja, o amor conjugal une duas famílias, e o respeito e a assistência aos sogros na velhice são expressões autênticas da caridade familiar e do cumprimento do quarto mandamento (CIC, 2218).",
+  "A longevidade de Tobias e a paz com que encerra seus dias são sinais bíblicos da bênção de Deus sobre quem viveu na justiça e na obediência. O cumprimento da queda de Nínive confirma que o Senhor dirige a história com sabedoria e justiça: o mal não prevalece para sempre, e aqueles que confiam no Senhor veem a Sua fidelidade se realizar.",
+  "Na nossa caminhada cotidiana, esse final nos enche de esperança e serenidade. Ele nos mostra que a obediência aos bons conselhos recebidos na família, o cuidado carinhoso com os idosos e a perseverança no bem trazem paz verdadeira para o coração. A história de Tobias ensina que, mesmo quando atravessamos vales escuros, doenças ou incertezas, quem permanece fiel a Deus e pratica a caridade colhe frutos duradouros de bênção para si e para toda a sua família."
+ ],
+ "tobias": {
+  "resumo": [
+   "Revela a ação amorosa dos santos anjos e o valor da família santificada. A história retrata dois lares israelitas fiéis no exílio da Assíria, mostrando que Deus nunca abandona os que praticam a oração sincera, o jejum e a esmola.",
+   "A providência do Altíssimo se manifesta de modo visível através do Arcanjo São Rafael, remédio de Deus e protetor dos viajantes, conduzindo a história do sofrimento à cura e demonstrando que a caridade para com os vivos e os mortos tem imenso valor aos olhos do Senhor."
+  ],
+  "caps": [
+   "A Fidelidade na Provação e a Caridade no Exílio",
+   "A Provação da Cegueira e a Paciência na Dor",
+   "O Clamor na Dor e a Providência Divina",
+   "Os Conselhos de um Pai e o Caminho da Sabedoria",
+   "O Guia e a Proteção do Santo Anjo",
+   "O Peixe no Rio Tigre e o Plano de Cura",
+   "Tobias conhece sua esposa",
+   "A Noite de Núpcias, a Oração e a Libertação",
+   "A retirada da herança",
+   "A Ansiedade dos Pais e a Despedida Abençoada",
+   "A Restauração da Visão e o Reencontro Abençoado",
+   "A Revelação de São Rafael e a Missão dos Anjos",
+   "O Cântico de Louvor",
+   "O Fim da Jornada, a Fé que Persevera e a Herança do Bem"
+  ]
+ },
+ "tercos": {
+  "santo-terco": [
+   [
+    "Na cruz",
+    "Faça o Sinal da Cruz e reze o Credo."
+   ],
+   [
+    "Na primeira conta grande",
+    "Reze um Pai-Nosso."
+   ],
+   [
+    "Nas três contas pequenas",
+    "Reze três Ave-Marias, pedindo fé, esperança e caridade. Termine com o Glória."
+   ],
+   [
+    "Na conta grande antes da medalha",
+    "Anuncie o primeiro mistério, leia a passagem, faça uma pausa e reze um Pai-Nosso."
+   ],
+   [
+    "Nas dez contas pequenas",
+    "Reze dez Ave-Marias, meditando o mistério. Não tenha pressa."
+   ],
+   [
+    "Na conta grande seguinte",
+    "Reze o Glória e a oração de Fátima. Depois anuncie o próximo mistério e reze o Pai-Nosso. Repita até completar as cinco dezenas.",
+    "Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o céu e socorrei principalmente as que mais precisarem."
+   ],
+   [
+    "Na medalha, ao terminar",
+    "Agradeça, reze a Salve-Rainha e encerre com o Sinal da Cruz."
+   ]
+  ],
+  "misericordia": [
+   [
+    "Na cruz",
+    "Faça o Sinal da Cruz."
+   ],
+   [
+    "Na primeira conta grande",
+    "Se quiser, reze três vezes esta invocação.",
+    "Ó Sangue e Água, que jorrastes do Coração de Jesus como fonte de misericórdia para nós, eu confio em Vós!"
+   ],
+   [
+    "Nas três contas pequenas",
+    "Reze um Pai-Nosso, uma Ave-Maria e o Credo."
+   ],
+   [
+    "Na conta grande antes da medalha",
+    "Reze a oração de oferecimento.",
+    "Eterno Pai, eu Vos ofereço o Corpo e o Sangue, a Alma e a Divindade de Vosso diletíssimo Filho, Nosso Senhor Jesus Cristo, em expiação dos nossos pecados e dos do mundo inteiro."
+   ],
+   [
+    "Nas dez contas pequenas",
+    "Em cada uma, reze:",
+    "Pela Sua dolorosa Paixão, tende misericórdia de nós e do mundo inteiro."
+   ],
+   [
+    "Na conta grande seguinte",
+    "Repita “Eterno Pai, eu Vos ofereço…” e siga assim até completar as cinco dezenas."
+   ],
+   [
+    "Na medalha, ao terminar",
+    "Reze três vezes a invocação final e faça o Sinal da Cruz.",
+    "Deus Santo, Deus Forte, Deus Imortal, tende piedade de nós e do mundo inteiro."
+   ]
+  ],
+  "sete-dores": [
+   [
+    "Na cruz",
+    "Faça o Sinal da Cruz e reze o Ato de Contrição."
+   ],
+   [
+    "Na primeira conta grande",
+    "Anuncie a primeira dor, leia a passagem e reze um Pai-Nosso."
+   ],
+   [
+    "Nas sete contas pequenas",
+    "Reze sete Ave-Marias, meditando aquela dor."
+   ],
+   [
+    "Na conta grande seguinte",
+    "Anuncie a próxima dor e reze o Pai-Nosso. Repita até completar as sete."
+   ],
+   [
+    "Nas três contas junto à cruz",
+    "Reze três Ave-Marias em honra das lágrimas de Nossa Senhora."
+   ],
+   [
+    "Na medalha, ao terminar",
+    "Encerre com a invocação e o Sinal da Cruz.",
+    "Rogai por nós, Virgem dolorosíssima, para que sejamos dignos das promessas de Cristo."
+   ]
+  ]
+ }
+}
